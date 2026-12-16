@@ -1,0 +1,45 @@
+Source: https://raw.githubusercontent.com/mafait/Thinknowlogy/master/data/grammar/English.txt
+Fetched: 2026-12-16 12:56 CST   md5 of full file: f737e264b5f3751de2c6306455a3a307
+Lines 270-310 of that file, verbatim:
+
+@23		:2304	$verb_plural_possessive_past_tense				had
+
+
+#--- Selection words ---
+@24		:0		$selection
+@24		:2400	$selection_If									if
+@24		:2401	$selection_Then									then
+@24		:2402	$selection_Else									else
+
+
+#--- Text ---
+@25		:0		$text
+
+
+#--- Feminine proper noun endings ---
+@0		:3000	$a
+@0		:3000	$ee
+@0		:3000	$ée
+@0		:3000	$ell
+@0		:3000	$ine
+@0		:3000	$lie
+@0		:3000	$lle
+@0		:3000	$lyn
+@0		:3000	$nn
+@0		:3000	$nne
+@0		:3000	$oan
+@0		:3000	$tte
+
+
+#--- Masculine proper noun endings ---
+#@0		:3001
+
+
+#--- Feminine singular noun endings ---
+#@0		:3002
+
+
+#--- Masculine singular noun endings ---
+#@0		:3003
+
+

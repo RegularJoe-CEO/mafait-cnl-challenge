@@ -1,0 +1,3 @@
+Tom is a cat.
+Every feline is warm.
+Every cat is a feline.

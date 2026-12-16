@@ -1,0 +1,3 @@
+Every vehicle is a car or a truck.
+Rex is a vehicle.
+Rex is not a car.

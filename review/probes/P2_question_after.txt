@@ -1,0 +1,2 @@
+Sam is a person.
+Every person is a man or a woman.

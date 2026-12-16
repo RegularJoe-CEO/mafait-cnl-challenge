@@ -1,0 +1,152 @@
+{
+ "note": "Cases removed because they encoded a rule the adversarial review (REVIEW.md) showed to be fitted. Kept here for the record; not run.",
+ "cases": [
+  {
+   "def": "8-question",
+   "id": "H12",
+   "note": "A relation the user entered as such is not questioned later when a selection rule arrives.",
+   "given": [
+    "Tom is a pupil of Ann.",
+    "Every pupil is a girl or a boy."
+   ],
+   "expect": [
+    {
+     "after": 1,
+     "type": "assumption",
+     "sentence": "A girl is probably not a boy."
+    }
+   ],
+   "forbid": [
+    {
+     "after": 1,
+     "pattern": "^Is Tom "
+    }
+   ],
+   "retired": "Encoded the question-entry gate (REVIEW.md issue 3): it required the program NOT to ask a valid question when the fact came before the rule. Questions no longer depend on input order."
+  },
+  {
+   "def": "8-order",
+   "id": "H16",
+   "inOrder": true,
+   "note": "Positive statements drawn from a class the individual got in the same step come after its negative statements.",
+   "given": [
+    "Every woman is feminine.",
+    "Every man is masculine.",
+    "Every king is a man.",
+    "Every queen is a woman.",
+    "Every monarch is a king or a queen.",
+    "Victoria is a monarch."
+   ],
+   "expect": [
+    {
+     "after": 5,
+     "type": "assumption",
+     "sentence": "Victoria is possibly a queen."
+    },
+    {
+     "after": 5,
+     "type": "assumption",
+     "sentence": "Victoria is possibly not a king."
+    },
+    {
+     "after": 5,
+     "type": "assumption",
+     "sentence": "Victoria is possibly a woman."
+    },
+    {
+     "after": 5,
+     "type": "assumption",
+     "sentence": "Victoria is possibly feminine."
+    }
+   ],
+   "writtenWith": "post-hoc: written in the same commit as the rule it tests (REVIEW.md issue 8), not independent evidence",
+   "retired": "Tested the 'positives from a class gained in the same step come after the negatives' rule (Anna was its only evidence, REVIEW.md issue 4). Rule removed."
+  },
+  {
+   "def": "9-order",
+   "id": "H17",
+   "inOrder": true,
+   "note": "Reasons through classes the individual got in the same step follow the order it got those classes (queen before woman before feminine), even when the woman rule is older.",
+   "given": [
+    "Every woman is feminine.",
+    "Every man is masculine.",
+    "Every king is a man.",
+    "Every queen is a woman.",
+    "Every monarch is a king or a queen.",
+    "Victoria is a monarch.",
+    "Display the justification report about Victoria."
+   ],
+   "expect": [
+    {
+     "after": 6,
+     "type": "assumption",
+     "sentence": "Victoria is possibly not a king. Because:"
+    },
+    {
+     "after": 6,
+     "type": "assumption",
+     "sentence": "- Every queen is not a king."
+    },
+    {
+     "after": 6,
+     "type": "assumption",
+     "sentence": "- Every woman is not a king."
+    },
+    {
+     "after": 6,
+     "type": "assumption",
+     "sentence": "- Every king is not feminine."
+    }
+   ],
+   "writtenWith": "post-hoc: written in the same commit as the rule it tests (REVIEW.md issue 8), not independent evidence",
+   "retired": "Tested the 'reasons follow the order the classes were gained in the same step' rule (Anna was its only evidence). Rule removed."
+  },
+  {
+   "def": "9-order",
+   "id": "H20",
+   "inOrder": true,
+   "note": "A concept's exclusion lists its reasons in the order the concept's superclass specifications are walked, newest stored first; the adjective route counts at the specification that gave the adjective (woman is feminine, older).",
+   "given": [
+    "Every woman is feminine.",
+    "Every man is masculine.",
+    "Every king is a man.",
+    "Every queen is a woman.",
+    "Display the justification report about queens."
+   ],
+   "expect": [
+    {
+     "after": 4,
+     "type": "conclusion",
+     "sentence": "Every queen is not a king. Because:"
+    },
+    {
+     "after": 4,
+     "type": "conclusion",
+     "sentence": "- Every woman is not a king."
+    },
+    {
+     "after": 4,
+     "type": "conclusion",
+     "sentence": "- Every king is not feminine."
+    },
+    {
+     "after": 4,
+     "type": "conclusion",
+     "sentence": "Every queen is not a man. Because:"
+    },
+    {
+     "after": 4,
+     "type": "conclusion",
+     "sentence": "- Every woman is not a man."
+    },
+    {
+     "after": 4,
+     "type": "conclusion",
+     "sentence": "- Every man is not feminine."
+    }
+   ],
+   "writtenWith": "post-hoc: written in the same commit as the rule it tests (REVIEW.md issue 8), not independent evidence",
+   "retired": "Tested the superclass-walk reason order for concepts (the mothers report was its only evidence). Rule removed."
+  }
+ ]
+}

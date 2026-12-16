@@ -1,0 +1,372 @@
+{
+ "note": "Held-out generalization cases: same definitions, words that never appear in the challenge. Not part of the scored 14, but must pass to show nothing is special-cased.",
+ "cases": [
+  {
+   "def": "1",
+   "id": "H1",
+   "given": [
+    "Rex is a dog of Mary.",
+    "Mary has a cat called Tom."
+   ],
+   "expect": [
+    {
+     "after": 0,
+     "type": "conclusion",
+     "sentence": "Mary has a dog called Rex."
+    },
+    {
+     "after": 1,
+     "type": "conclusion",
+     "sentence": "Tom is a cat of Mary."
+    }
+   ]
+  },
+  {
+   "def": "2",
+   "id": "H2",
+   "given": [
+    "Every house has an attic.",
+    "An umbrella is part of every kit."
+   ],
+   "expect": [
+    {
+     "after": 0,
+     "type": "conclusion",
+     "sentence": "An attic is part of every house."
+    },
+    {
+     "after": 1,
+     "type": "conclusion",
+     "sentence": "Every kit has an umbrella."
+    }
+   ]
+  },
+  {
+   "def": "3",
+   "id": "H3",
+   "given": [
+    "Every kind of metal has a specific melting point.",
+    "An odor is characteristic for every kind of cheese."
+   ],
+   "expect": [
+    {
+     "after": 0,
+     "type": "conclusion",
+     "sentence": "A melting point is characteristic for every kind of metal."
+    },
+    {
+     "after": 1,
+     "type": "conclusion",
+     "sentence": "Every kind of cheese has a specific odor."
+    }
+   ]
+  },
+  {
+   "def": "4",
+   "id": "H4",
+   "given": [
+    "Every hand has a thumb, a palm and a finger."
+   ],
+   "expect": [
+    {
+     "after": 0,
+     "type": "conclusion",
+     "sentence": "A thumb, a palm and a finger are part of every hand."
+    }
+   ]
+  },
+  {
+   "def": "5/6",
+   "id": "H5-6",
+   "given": [
+    "Every team has a coach and a player.",
+    "Zoe is a coach.",
+    "Liam has a coach."
+   ],
+   "expect": [
+    {
+     "after": 1,
+     "type": "conclusion",
+     "sentence": "Zoe is part of a team."
+    },
+    {
+     "after": 1,
+     "type": "assumption",
+     "sentence": "Zoe has probably a player."
+    },
+    {
+     "after": 2,
+     "type": "assumption",
+     "sentence": "Liam is probably a player."
+    },
+    {
+     "after": 2,
+     "type": "assumption",
+     "sentence": "Liam is probably part of a team."
+    }
+   ]
+  },
+  {
+   "def": "7",
+   "id": "H7",
+   "given": [
+    "Kim has 2 eggs.",
+    "Lee has 10 eggs."
+   ],
+   "expect": [
+    {
+     "after": 1,
+     "type": "conclusion",
+     "sentence": "Kim and Lee have 12 eggs together."
+    }
+   ]
+  },
+  {
+   "def": "8/9",
+   "id": "H8-9",
+   "given": [
+    "Bob is an uncle of Sam.",
+    "Ted is an uncle of Sam."
+   ],
+   "expect": [
+    {
+     "after": 1,
+     "type": "conclusion",
+     "sentence": "Ted and Bob are uncle [plural of 'uncle' is unknown]."
+    },
+    {
+     "after": 1,
+     "type": "conclusion",
+     "sentence": "Sam has 2 uncle [plural of 'uncle' is unknown], called Bob and Ted."
+    }
+   ]
+  },
+  {
+   "def": "10/11",
+   "id": "H10-11",
+   "given": [
+    "Max was the captain of Troy.",
+    "Every captain is a sailor."
+   ],
+   "expect": [
+    {
+     "after": 0,
+     "type": "conclusion",
+     "sentence": "Troy has no captain anymore."
+    },
+    {
+     "after": 0,
+     "type": "conclusion",
+     "sentence": "Troy had a captain called Max."
+    },
+    {
+     "after": 1,
+     "type": "conclusion",
+     "sentence": "Max was a sailor."
+    }
+   ]
+  },
+  {
+   "def": "12/13",
+   "id": "H12-13",
+   "given": [
+    "Every vehicle is a car or a truck.",
+    "Kit is a car and a truck.",
+    "Kit is a vehicle.",
+    "Kit is not a car."
+   ],
+   "expect": [
+    {
+     "after": 1,
+     "type": "conflict",
+     "sentence": "Every vehicle is a car or a truck."
+    },
+    {
+     "after": 2,
+     "type": "question",
+     "sentence": "Is Kit a car or a truck?"
+    },
+    {
+     "after": 3,
+     "type": "answered",
+     "sentence": "Is Kit a car or a truck?"
+    },
+    {
+     "after": 3,
+     "type": "conclusion",
+     "sentence": "Kit is a truck."
+    }
+   ]
+  },
+  {
+   "def": "14",
+   "id": "H14",
+   "given": [
+    "Ann Lee is the chair of the Rotary Club.",
+    "Bo Ray is the chair of the Rotary Club."
+   ],
+   "expect": [
+    {
+     "after": 1,
+     "type": "conclusion",
+     "sentence": "The Rotary Club has a new chair called Bo Ray."
+    },
+    {
+     "after": 1,
+     "type": "conclusion",
+     "sentence": "The Rotary Club has a previous chair called Ann Lee."
+    }
+   ]
+  },
+  {
+   "def": "7",
+   "id": "H11",
+   "note": "Definition 7 with a singular and a plural noun (1 pear + 2 pears).",
+   "given": [
+    "Tom has 1 pear.",
+    "Ann has 2 pears."
+   ],
+   "expect": [
+    {
+     "after": 1,
+     "type": "conclusion",
+     "sentence": "Tom and Ann have 3 pears together."
+    }
+   ]
+  },
+  {
+   "def": "8-question",
+   "id": "H13",
+   "note": "The same relation entered from the other side: the converted view is the system's own conclusion, so it asks.",
+   "given": [
+    "Ann has a pupil called Tom.",
+    "Every pupil is a girl or a boy."
+   ],
+   "expect": [
+    {
+     "after": 1,
+     "type": "question",
+     "sentence": "Is Tom a girl or a boy?"
+    }
+   ]
+  },
+  {
+   "def": "8-question",
+   "id": "H14",
+   "note": "A classification entered now is questioned now.",
+   "given": [
+    "Every pet is a cat or a dog.",
+    "Rex is a pet."
+   ],
+   "expect": [
+    {
+     "after": 1,
+     "type": "question",
+     "sentence": "Is Rex a cat or a dog?"
+    }
+   ]
+  },
+  {
+   "def": "9-order",
+   "id": "H15",
+   "inOrder": true,
+   "note": "Negative statements about an individual follow the age of the rule they came from, newest rule first.",
+   "given": [
+    "Every woman is feminine.",
+    "Every man is masculine.",
+    "Every king is a man.",
+    "Every queen is a woman.",
+    "Every nun is feminine.",
+    "Arthur is a king."
+   ],
+   "expect": [
+    {
+     "after": 5,
+     "type": "conclusion",
+     "sentence": "Arthur is not a nun."
+    },
+    {
+     "after": 5,
+     "type": "conclusion",
+     "sentence": "Arthur is not a queen."
+    },
+    {
+     "after": 5,
+     "type": "conclusion",
+     "sentence": "Arthur is not a woman."
+    }
+   ],
+   "writtenWith": "post-hoc: written in the same commit as the rule it tests (REVIEW.md issue 8), not independent evidence"
+  },
+  {
+   "def": "9-order",
+   "id": "H18",
+   "inOrder": true,
+   "note": "Renewal: a specification that gets new justifications in a later step is stored again and is reported with that step's facts, before the facts derived after it (not a woman before masculine); the older 'man' comes after.",
+   "given": [
+    "Every person is a man or a woman.",
+    "Every king is a man.",
+    "Arthur was a king.",
+    "Every woman is feminine.",
+    "Every man is masculine.",
+    "Display the justification report about Arthur."
+   ],
+   "expect": [
+    {
+     "after": 5,
+     "type": "conclusion",
+     "sentence": "Arthur was not a woman. Because:"
+    },
+    {
+     "after": 5,
+     "type": "conclusion",
+     "sentence": "Arthur was masculine. Because:"
+    },
+    {
+     "after": 5,
+     "type": "conclusion",
+     "sentence": "Arthur was not feminine. Because:"
+    },
+    {
+     "after": 5,
+     "type": "conclusion",
+     "sentence": "Arthur was a man. Because:"
+    }
+   ],
+   "writtenWith": "post-hoc: written in the same commit as the rule it tests (REVIEW.md issue 8), not independent evidence"
+  },
+  {
+   "def": "9-order",
+   "id": "H19",
+   "inOrder": true,
+   "note": "Reasons through equally old rules follow the order those rules were derived and shown (man rule before king rule), not storage number.",
+   "given": [
+    "Every king is a man.",
+    "Arthur was a king.",
+    "Every woman is feminine.",
+    "Every man is masculine.",
+    "Every girl is feminine.",
+    "Every princess is a girl or a woman.",
+    "Display the justification report about Arthur."
+   ],
+   "expect": [
+    {
+     "after": 6,
+     "type": "conclusion",
+     "sentence": "Arthur was not a princess. Because:"
+    },
+    {
+     "after": 6,
+     "type": "conclusion",
+     "sentence": "- Every man is not a princess."
+    },
+    {
+     "after": 6,
+     "type": "conclusion",
+     "sentence": "- Every king is not a princess."
+    }
+   ],
+   "writtenWith": "post-hoc: written in the same commit as the rule it tests (REVIEW.md issue 8), not independent evidence"
+  }
+ ]
+}

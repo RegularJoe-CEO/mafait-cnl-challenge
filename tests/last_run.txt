@@ -1,0 +1,63 @@
+PASS  definition 1
+      ok   D1-a [conclusion] expected: John has a son called Paul.
+      ok   D1-b [conclusion] expected: Laura is a daughter of Anna.
+PASS  definition 2
+      ok   D2-a [conclusion] expected: An engine is part of every car.
+      ok   D2-b [conclusion] expected: Every sailboat has a sail.
+PASS  definition 3
+      ok   D3-a [conclusion] expected: A boiling point is characteristic for every kind of liquid.
+      ok   D3-b [conclusion] expected: Every kind of gas has a specific condensation point.
+PASS  definition 4
+      ok   D4 [conclusion] expected: A parent and a child are part of every family.
+PASS  definition 5a
+      ok   D5a-a [conclusion] expected: Michael is part of a family.
+      ok   D5a-b [conclusion] expected: Adam is part of a family.
+PASS  definition 5b
+      ok   D5b-a [assumption] expected: Michael has probably a child.
+      ok   D5b-b [assumption] expected: Adam has probably a parent.
+PASS  definition 6a
+      ok   D6a-a [assumption] expected: Peter is probably part of a family.
+      ok   D6a-b [assumption] expected: Ronald is probably part of a family.
+PASS  definition 6b
+      ok   D6b-a [assumption] expected: Peter is probably a child.
+      ok   D6b-b [assumption] expected: Ronald is probably a parent.
+PASS  definition 7
+      ok   D7-a [conclusion] expected: John and Peter have 7 apples together.
+      ok  D7-neg must not generate /together/
+PASS  definition 8
+      ok   D8 [conclusion] expected: John and Michael are parent [plural of 'parent' is unknown].
+      ok   D8 [conclusion] expected: John, Michael and Anna are parent [plural of 'parent' is unknown].
+PASS  definition 9
+      ok   D9 [conclusion] expected: Paul has a parent called John.
+      ok   D9 [conclusion] expected: Paul has 2 parent [plural of 'parent' is unknown], called John and Anna.
+      ok   D9 [confirmed] expected: Paul has 2 parent [plural of 'parent' is unknown], called John and Anna.
+      ok   D9 [notice] expected: You have entered plural noun "parents", which was unknown to me.
+PASS  definition 10
+      ok   D10 [conclusion] expected: Joe has no father anymore.
+      ok   D10 [conclusion] expected: Joe had a father called James.
+      ok   D10 [undefined] expected: undefined
+PASS  definition 11
+      ok   D11 [conclusion] expected: James was a man.
+PASS  definition 12
+      ok   D12 [conflict] expected: Every person is a man or a woman.
+      ok   D12 [question] expected: Is Alex a man or a woman?
+PASS  definition 13
+      ok   D13 [answered] expected: Is Alex a man or a woman?
+      ok   D13 [assumption] expected: Alex is probably a man.
+PASS  definition 14
+      ok   D14 [conclusion] expected: The United States has a president called Donald Trump.
+      ok   D14 [conclusion] expected: The United States has a new president called Joe Biden.
+      ok   D14 [conclusion] expected: The United States has a previous president called Donald Trump.
+      ok   D14 [conclusion] expected: The United States has a new president called Donald Trump.
+      ok   D14 [conclusion] expected: The United States has a previous president called Joe Biden.
+      ok   D14 [conclusion] expected: The United States had a president called Donald Trump.
+
+Definitions passing: 16 of 16 rows (5a/5b/6a/6b are halves; 14 definitions total)
+Held-out generalization cases: 15/16 pass  FAIL H18 [null]
+Example open-class words found in program source: none
+Block 8: FAIL (105/107 screenshot lines matched in order; 107 present in the right step and section in any order; 6 extra lines)
+Block 9: FAIL (383/420 screenshot lines matched in order; 417 present in the right step and section in any order; 76 extra lines)
+ORDER-DEPENDENT challenge_blocks_1to8: missing ["John and Peter have 7 apples together.","John, Michael and Anna are parents."]; extra ["Peter and John have 7 apples together.","Anna, John and Michael are parents."]
+Order invariance: 7/8 sentence sets give the same knowledge under 54 reorderings
+Review counter-examples: 5/5 pass (both input orders)
+Rename test: PASS (identical scores)

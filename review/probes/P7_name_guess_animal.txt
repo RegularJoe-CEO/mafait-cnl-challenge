@@ -1,0 +1,5 @@
+Every animal is a male or a female.
+Every male is masculine.
+Every female is feminine.
+Every pet is an animal.
+Luna is a pet.
