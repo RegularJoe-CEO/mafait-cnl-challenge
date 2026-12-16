@@ -1,0 +1,4830 @@
+{
+ "ranAt": "2026-12-16T23:48:12.220Z",
+ "command": "node tests/run.mjs",
+ "cases": [
+  {
+   "id": "D1-a",
+   "def": "1",
+   "given": [
+    "Paul is a son of John."
+   ],
+   "pass": true,
+   "checks": [
+    {
+     "after": 0,
+     "type": "conclusion",
+     "sentence": "John has a son called Paul.",
+     "pass": true,
+     "generated": "John has a son called Paul."
+    }
+   ],
+   "outputs": [
+    [
+     {
+      "type": "conclusion",
+      "sentence": "John has a son called Paul."
+     }
+    ]
+   ]
+  },
+  {
+   "id": "D1-b",
+   "def": "1",
+   "given": [
+    "Anna has a daughter called Laura."
+   ],
+   "pass": true,
+   "checks": [
+    {
+     "after": 0,
+     "type": "conclusion",
+     "sentence": "Laura is a daughter of Anna.",
+     "pass": true,
+     "generated": "Laura is a daughter of Anna."
+    }
+   ],
+   "outputs": [
+    [
+     {
+      "type": "conclusion",
+      "sentence": "Laura is a daughter of Anna."
+     }
+    ]
+   ]
+  },
+  {
+   "id": "D2-a",
+   "def": "2",
+   "given": [
+    "Every car has an engine."
+   ],
+   "pass": true,
+   "checks": [
+    {
+     "after": 0,
+     "type": "conclusion",
+     "sentence": "An engine is part of every car.",
+     "pass": true,
+     "generated": "An engine is part of every car."
+    }
+   ],
+   "outputs": [
+    [
+     {
+      "type": "conclusion",
+      "sentence": "An engine is part of every car."
+     }
+    ]
+   ]
+  },
+  {
+   "id": "D2-b",
+   "def": "2",
+   "given": [
+    "A sail is part of every sailboat."
+   ],
+   "pass": true,
+   "checks": [
+    {
+     "after": 0,
+     "type": "conclusion",
+     "sentence": "Every sailboat has a sail.",
+     "pass": true,
+     "generated": "Every sailboat has a sail."
+    }
+   ],
+   "outputs": [
+    [
+     {
+      "type": "conclusion",
+      "sentence": "Every sailboat has a sail."
+     }
+    ]
+   ]
+  },
+  {
+   "id": "D3-a",
+   "def": "3",
+   "given": [
+    "Every kind of liquid has a specific boiling point."
+   ],
+   "pass": true,
+   "checks": [
+    {
+     "after": 0,
+     "type": "conclusion",
+     "sentence": "A boiling point is characteristic for every kind of liquid.",
+     "pass": true,
+     "generated": "A boiling point is characteristic for every kind of liquid."
+    }
+   ],
+   "outputs": [
+    [
+     {
+      "type": "conclusion",
+      "sentence": "A boiling point is characteristic for every kind of liquid."
+     }
+    ]
+   ]
+  },
+  {
+   "id": "D3-b",
+   "def": "3",
+   "given": [
+    "A condensation point is characteristic for every kind of gas."
+   ],
+   "pass": true,
+   "checks": [
+    {
+     "after": 0,
+     "type": "conclusion",
+     "sentence": "Every kind of gas has a specific condensation point.",
+     "pass": true,
+     "generated": "Every kind of gas has a specific condensation point."
+    }
+   ],
+   "outputs": [
+    [
+     {
+      "type": "conclusion",
+      "sentence": "Every kind of gas has a specific condensation point."
+     }
+    ]
+   ]
+  },
+  {
+   "id": "D4",
+   "def": "4",
+   "given": [
+    "Every family has a parent and a child."
+   ],
+   "pass": true,
+   "checks": [
+    {
+     "after": 0,
+     "type": "conclusion",
+     "sentence": "A parent and a child are part of every family.",
+     "pass": true,
+     "generated": "A parent and a child are part of every family."
+    }
+   ],
+   "outputs": [
+    [
+     {
+      "type": "conclusion",
+      "sentence": "A parent and a child are part of every family."
+     }
+    ]
+   ]
+  },
+  {
+   "id": "D5a-a",
+   "def": "5a",
+   "given": [
+    "Every family has a parent and a child.",
+    "Michael is a parent."
+   ],
+   "pass": true,
+   "checks": [
+    {
+     "after": 1,
+     "type": "conclusion",
+     "sentence": "Michael is part of a family.",
+     "pass": true,
+     "generated": "Michael is part of a family."
+    }
+   ],
+   "outputs": [
+    [
+     {
+      "type": "conclusion",
+      "sentence": "A parent and a child are part of every family."
+     }
+    ],
+    [
+     {
+      "type": "conclusion",
+      "sentence": "Michael is part of a family."
+     },
+     {
+      "type": "assumption",
+      "sentence": "Michael has probably a child."
+     }
+    ]
+   ]
+  },
+  {
+   "id": "D5a-b",
+   "def": "5a",
+   "given": [
+    "Every family has a parent and a child.",
+    "Adam is a child."
+   ],
+   "pass": true,
+   "checks": [
+    {
+     "after": 1,
+     "type": "conclusion",
+     "sentence": "Adam is part of a family.",
+     "pass": true,
+     "generated": "Adam is part of a family."
+    }
+   ],
+   "outputs": [
+    [
+     {
+      "type": "conclusion",
+      "sentence": "A parent and a child are part of every family."
+     }
+    ],
+    [
+     {
+      "type": "conclusion",
+      "sentence": "Adam is part of a family."
+     },
+     {
+      "type": "assumption",
+      "sentence": "Adam has probably a parent."
+     }
+    ]
+   ]
+  },
+  {
+   "id": "D5b-a",
+   "def": "5b",
+   "given": [
+    "Every family has a parent and a child.",
+    "Michael is a parent."
+   ],
+   "pass": true,
+   "checks": [
+    {
+     "after": 1,
+     "type": "assumption",
+     "sentence": "Michael has probably a child.",
+     "pass": true,
+     "generated": "Michael has probably a child."
+    }
+   ],
+   "outputs": [
+    [
+     {
+      "type": "conclusion",
+      "sentence": "A parent and a child are part of every family."
+     }
+    ],
+    [
+     {
+      "type": "conclusion",
+      "sentence": "Michael is part of a family."
+     },
+     {
+      "type": "assumption",
+      "sentence": "Michael has probably a child."
+     }
+    ]
+   ]
+  },
+  {
+   "id": "D5b-b",
+   "def": "5b",
+   "given": [
+    "Every family has a parent and a child.",
+    "Adam is a child."
+   ],
+   "pass": true,
+   "checks": [
+    {
+     "after": 1,
+     "type": "assumption",
+     "sentence": "Adam has probably a parent.",
+     "pass": true,
+     "generated": "Adam has probably a parent."
+    }
+   ],
+   "outputs": [
+    [
+     {
+      "type": "conclusion",
+      "sentence": "A parent and a child are part of every family."
+     }
+    ],
+    [
+     {
+      "type": "conclusion",
+      "sentence": "Adam is part of a family."
+     },
+     {
+      "type": "assumption",
+      "sentence": "Adam has probably a parent."
+     }
+    ]
+   ]
+  },
+  {
+   "id": "D6a-a",
+   "def": "6a",
+   "given": [
+    "Every family has a parent and a child.",
+    "Peter has a parent."
+   ],
+   "pass": true,
+   "checks": [
+    {
+     "after": 1,
+     "type": "assumption",
+     "sentence": "Peter is probably part of a family.",
+     "pass": true,
+     "generated": "Peter is probably part of a family."
+    }
+   ],
+   "outputs": [
+    [
+     {
+      "type": "conclusion",
+      "sentence": "A parent and a child are part of every family."
+     }
+    ],
+    [
+     {
+      "type": "assumption",
+      "sentence": "Peter is probably a child."
+     },
+     {
+      "type": "assumption",
+      "sentence": "Peter is probably part of a family."
+     }
+    ]
+   ]
+  },
+  {
+   "id": "D6a-b",
+   "def": "6a",
+   "given": [
+    "Every family has a parent and a child.",
+    "Ronald has a child."
+   ],
+   "pass": true,
+   "checks": [
+    {
+     "after": 1,
+     "type": "assumption",
+     "sentence": "Ronald is probably part of a family.",
+     "pass": true,
+     "generated": "Ronald is probably part of a family."
+    }
+   ],
+   "outputs": [
+    [
+     {
+      "type": "conclusion",
+      "sentence": "A parent and a child are part of every family."
+     }
+    ],
+    [
+     {
+      "type": "assumption",
+      "sentence": "Ronald is probably a parent."
+     },
+     {
+      "type": "assumption",
+      "sentence": "Ronald is probably part of a family."
+     }
+    ]
+   ]
+  },
+  {
+   "id": "D6b-a",
+   "def": "6b",
+   "given": [
+    "Every family has a parent and a child.",
+    "Peter has a parent."
+   ],
+   "pass": true,
+   "checks": [
+    {
+     "after": 1,
+     "type": "assumption",
+     "sentence": "Peter is probably a child.",
+     "pass": true,
+     "generated": "Peter is probably a child."
+    }
+   ],
+   "outputs": [
+    [
+     {
+      "type": "conclusion",
+      "sentence": "A parent and a child are part of every family."
+     }
+    ],
+    [
+     {
+      "type": "assumption",
+      "sentence": "Peter is probably a child."
+     },
+     {
+      "type": "assumption",
+      "sentence": "Peter is probably part of a family."
+     }
+    ]
+   ]
+  },
+  {
+   "id": "D6b-b",
+   "def": "6b",
+   "given": [
+    "Every family has a parent and a child.",
+    "Ronald has a child."
+   ],
+   "pass": true,
+   "checks": [
+    {
+     "after": 1,
+     "type": "assumption",
+     "sentence": "Ronald is probably a parent.",
+     "pass": true,
+     "generated": "Ronald is probably a parent."
+    }
+   ],
+   "outputs": [
+    [
+     {
+      "type": "conclusion",
+      "sentence": "A parent and a child are part of every family."
+     }
+    ],
+    [
+     {
+      "type": "assumption",
+      "sentence": "Ronald is probably a parent."
+     },
+     {
+      "type": "assumption",
+      "sentence": "Ronald is probably part of a family."
+     }
+    ]
+   ]
+  },
+  {
+   "id": "D7-a",
+   "def": "7",
+   "given": [
+    "John has 3 apples.",
+    "Peter has 4 apples."
+   ],
+   "pass": true,
+   "checks": [
+    {
+     "after": 1,
+     "type": "conclusion",
+     "sentence": "John and Peter have 7 apples together.",
+     "pass": true,
+     "generated": "John and Peter have 7 apples together."
+    }
+   ],
+   "outputs": [
+    [
+     {
+      "type": "notice",
+      "sentence": "You have entered plural noun \"apples\", which was unknown to me."
+     }
+    ],
+    [
+     {
+      "type": "conclusion",
+      "sentence": "John and Peter have 7 apples together."
+     }
+    ]
+   ]
+  },
+  {
+   "id": "D7-neg",
+   "def": "7",
+   "given": [
+    "John has 3 apples.",
+    "Peter has 4 pears."
+   ],
+   "pass": true,
+   "checks": [
+    {
+     "forbid": "together",
+     "after": 1,
+     "pass": true,
+     "generated": []
+    }
+   ],
+   "outputs": [
+    [
+     {
+      "type": "notice",
+      "sentence": "You have entered plural noun \"apples\", which was unknown to me."
+     }
+    ],
+    [
+     {
+      "type": "notice",
+      "sentence": "You have entered plural noun \"pears\", which was unknown to me."
+     }
+    ]
+   ]
+  },
+  {
+   "id": "D8",
+   "def": "8",
+   "given": [
+    "Every family has a parent and a child.",
+    "Michael is a parent.",
+    "John is a parent of Paul.",
+    "Anna is a parent of Paul."
+   ],
+   "pass": true,
+   "checks": [
+    {
+     "after": 2,
+     "type": "conclusion",
+     "sentence": "John and Michael are parent [plural of 'parent' is unknown].",
+     "pass": true,
+     "generated": "John and Michael are parent [plural of 'parent' is unknown]."
+    },
+    {
+     "after": 3,
+     "type": "conclusion",
+     "sentence": "John, Michael and Anna are parent [plural of 'parent' is unknown].",
+     "pass": true,
+     "generated": "John, Michael and Anna are parent [plural of 'parent' is unknown]."
+    }
+   ],
+   "outputs": [
+    [
+     {
+      "type": "conclusion",
+      "sentence": "A parent and a child are part of every family."
+     }
+    ],
+    [
+     {
+      "type": "conclusion",
+      "sentence": "Michael is part of a family."
+     },
+     {
+      "type": "assumption",
+      "sentence": "Michael has probably a child."
+     }
+    ],
+    [
+     {
+      "type": "conclusion",
+      "sentence": "John is part of a family."
+     },
+     {
+      "type": "conclusion",
+      "sentence": "Paul has a parent called John."
+     },
+     {
+      "type": "conclusion",
+      "sentence": "John and Michael are parent [plural of 'parent' is unknown]."
+     },
+     {
+      "type": "assumption",
+      "sentence": "Paul is probably a child of John."
+     },
+     {
+      "type": "assumption",
+      "sentence": "Paul is probably part of a family."
+     }
+    ],
+    [
+     {
+      "type": "conclusion",
+      "sentence": "Anna is part of a family."
+     },
+     {
+      "type": "conclusion",
+      "sentence": "Paul has 2 parent [plural of 'parent' is unknown], called John and Anna."
+     },
+     {
+      "type": "conclusion",
+      "sentence": "John, Michael and Anna are parent [plural of 'parent' is unknown]."
+     },
+     {
+      "type": "assumption",
+      "sentence": "Paul is probably a child of Anna."
+     },
+     {
+      "type": "assumption",
+      "sentence": "Paul is probably a child of John and Anna."
+     }
+    ]
+   ]
+  },
+  {
+   "id": "D9",
+   "def": "9",
+   "given": [
+    "Every family has a parent and a child.",
+    "Michael is a parent.",
+    "John is a parent of Paul.",
+    "Anna is a parent of Paul.",
+    "Paul has 2 parents, called John and Anna."
+   ],
+   "pass": true,
+   "checks": [
+    {
+     "after": 2,
+     "type": "conclusion",
+     "sentence": "Paul has a parent called John.",
+     "pass": true,
+     "generated": "Paul has a parent called John."
+    },
+    {
+     "after": 3,
+     "type": "conclusion",
+     "sentence": "Paul has 2 parent [plural of 'parent' is unknown], called John and Anna.",
+     "pass": true,
+     "generated": "Paul has 2 parent [plural of 'parent' is unknown], called John and Anna."
+    },
+    {
+     "after": 4,
+     "type": "confirmed",
+     "sentence": "Paul has 2 parent [plural of 'parent' is unknown], called John and Anna.",
+     "pass": true,
+     "generated": "Paul has 2 parent [plural of 'parent' is unknown], called John and Anna."
+    },
+    {
+     "after": 4,
+     "type": "notice",
+     "sentence": "You have entered plural noun \"parents\", which was unknown to me.",
+     "pass": true,
+     "generated": "You have entered plural noun \"parents\", which was unknown to me."
+    }
+   ],
+   "outputs": [
+    [
+     {
+      "type": "conclusion",
+      "sentence": "A parent and a child are part of every family."
+     }
+    ],
+    [
+     {
+      "type": "conclusion",
+      "sentence": "Michael is part of a family."
+     },
+     {
+      "type": "assumption",
+      "sentence": "Michael has probably a child."
+     }
+    ],
+    [
+     {
+      "type": "conclusion",
+      "sentence": "John is part of a family."
+     },
+     {
+      "type": "conclusion",
+      "sentence": "Paul has a parent called John."
+     },
+     {
+      "type": "conclusion",
+      "sentence": "John and Michael are parent [plural of 'parent' is unknown]."
+     },
+     {
+      "type": "assumption",
+      "sentence": "Paul is probably a child of John."
+     },
+     {
+      "type": "assumption",
+      "sentence": "Paul is probably part of a family."
+     }
+    ],
+    [
+     {
+      "type": "conclusion",
+      "sentence": "Anna is part of a family."
+     },
+     {
+      "type": "conclusion",
+      "sentence": "Paul has 2 parent [plural of 'parent' is unknown], called John and Anna."
+     },
+     {
+      "type": "conclusion",
+      "sentence": "John, Michael and Anna are parent [plural of 'parent' is unknown]."
+     },
+     {
+      "type": "assumption",
+      "sentence": "Paul is probably a child of Anna."
+     },
+     {
+      "type": "assumption",
+      "sentence": "Paul is probably a child of John and Anna."
+     }
+    ],
+    [
+     {
+      "type": "confirmed",
+      "sentence": "Paul has 2 parent [plural of 'parent' is unknown], called John and Anna."
+     },
+     {
+      "type": "notice",
+      "sentence": "You have entered plural noun \"parents\", which was unknown to me."
+     }
+    ]
+   ]
+  },
+  {
+   "id": "D10",
+   "def": "10",
+   "given": [
+    "James was the father of Joe."
+   ],
+   "pass": true,
+   "checks": [
+    {
+     "after": 0,
+     "type": "conclusion",
+     "sentence": "Joe has no father anymore.",
+     "pass": true,
+     "generated": "Joe has no father anymore."
+    },
+    {
+     "after": 0,
+     "type": "conclusion",
+     "sentence": "Joe had a father called James.",
+     "pass": true,
+     "generated": "Joe had a father called James."
+    },
+    {
+     "order": [
+      "Joe has no father anymore.",
+      "Joe had a father called James."
+     ],
+     "after": 0,
+     "pass": true,
+     "generated": [
+      "Joe has no father anymore.",
+      "Joe had a father called James."
+     ]
+    }
+   ],
+   "outputs": [
+    [
+     {
+      "type": "conclusion",
+      "sentence": "Joe has no father anymore."
+     },
+     {
+      "type": "conclusion",
+      "sentence": "Joe had a father called James."
+     }
+    ]
+   ]
+  },
+  {
+   "id": "D11",
+   "def": "11",
+   "given": [
+    "James was the father of Joe.",
+    "Every father is a man."
+   ],
+   "pass": true,
+   "checks": [
+    {
+     "after": 1,
+     "type": "conclusion",
+     "sentence": "James was a man.",
+     "pass": true,
+     "generated": "James was a man."
+    }
+   ],
+   "outputs": [
+    [
+     {
+      "type": "conclusion",
+      "sentence": "Joe has no father anymore."
+     },
+     {
+      "type": "conclusion",
+      "sentence": "Joe had a father called James."
+     }
+    ],
+    [
+     {
+      "type": "conclusion",
+      "sentence": "James was a man."
+     }
+    ]
+   ]
+  },
+  {
+   "id": "D12",
+   "def": "12",
+   "given": [
+    "Every person is a man or a woman.",
+    "Alex is a man and a woman.",
+    "Alex is a person."
+   ],
+   "pass": true,
+   "checks": [
+    {
+     "after": 1,
+     "type": "conflict",
+     "sentence": "Every person is a man or a woman.",
+     "pass": true,
+     "generated": "Every person is a man or a woman."
+    },
+    {
+     "after": 2,
+     "type": "question",
+     "sentence": "Is Alex a man or a woman?",
+     "pass": true,
+     "generated": "Is Alex a man or a woman?"
+    }
+   ],
+   "outputs": [
+    [
+     {
+      "type": "assumption",
+      "sentence": "A man is probably not a woman."
+     },
+     {
+      "type": "assumption",
+      "sentence": "A woman is probably not a man."
+     }
+    ],
+    [
+     {
+      "type": "conflict",
+      "sentence": "Every person is a man or a woman."
+     }
+    ],
+    [
+     {
+      "type": "question",
+      "sentence": "Is Alex a man or a woman?"
+     }
+    ]
+   ]
+  },
+  {
+   "id": "D13",
+   "def": "13",
+   "given": [
+    "Every person is a man or a woman.",
+    "Alex is a person.",
+    "Alex is not a woman."
+   ],
+   "pass": true,
+   "checks": [
+    {
+     "after": 2,
+     "type": "answered",
+     "sentence": "Is Alex a man or a woman?",
+     "pass": true,
+     "generated": "Is Alex a man or a woman?"
+    },
+    {
+     "after": 2,
+     "type": "assumption",
+     "sentence": "Alex is probably a man.",
+     "pass": true,
+     "generated": "Alex is probably a man."
+    }
+   ],
+   "outputs": [
+    [
+     {
+      "type": "assumption",
+      "sentence": "A man is probably not a woman."
+     },
+     {
+      "type": "assumption",
+      "sentence": "A woman is probably not a man."
+     }
+    ],
+    [
+     {
+      "type": "question",
+      "sentence": "Is Alex a man or a woman?"
+     }
+    ],
+    [
+     {
+      "type": "answered",
+      "sentence": "Is Alex a man or a woman?"
+     },
+     {
+      "type": "assumption",
+      "sentence": "Alex is probably a man."
+     }
+    ]
+   ]
+  },
+  {
+   "id": "D14",
+   "def": "14",
+   "given": [
+    "Donald Trump is the president of the United States.",
+    "Joe Biden is the president of the United States.",
+    "Donald Trump is the president of the United States."
+   ],
+   "pass": true,
+   "checks": [
+    {
+     "after": 0,
+     "type": "conclusion",
+     "sentence": "The United States has a president called Donald Trump.",
+     "pass": true,
+     "generated": "The United States has a president called Donald Trump."
+    },
+    {
+     "after": 1,
+     "type": "conclusion",
+     "sentence": "The United States has a new president called Joe Biden.",
+     "pass": true,
+     "generated": "The United States has a new president called Joe Biden."
+    },
+    {
+     "after": 1,
+     "type": "conclusion",
+     "sentence": "The United States has a previous president called Donald Trump.",
+     "pass": true,
+     "generated": "The United States has a previous president called Donald Trump."
+    },
+    {
+     "after": 2,
+     "type": "conclusion",
+     "sentence": "The United States has a new president called Donald Trump.",
+     "pass": true,
+     "generated": "The United States has a new president called Donald Trump."
+    },
+    {
+     "after": 2,
+     "type": "conclusion",
+     "sentence": "The United States has a previous president called Joe Biden.",
+     "pass": true,
+     "generated": "The United States has a previous president called Joe Biden."
+    },
+    {
+     "after": 2,
+     "type": "conclusion",
+     "sentence": "The United States had a president called Donald Trump.",
+     "pass": true,
+     "generated": "The United States had a president called Donald Trump."
+    }
+   ],
+   "outputs": [
+    [
+     {
+      "type": "conclusion",
+      "sentence": "The United States has a president called Donald Trump."
+     }
+    ],
+    [
+     {
+      "type": "conclusion",
+      "sentence": "The United States has a new president called Joe Biden."
+     },
+     {
+      "type": "conclusion",
+      "sentence": "The United States has a previous president called Donald Trump."
+     }
+    ],
+    [
+     {
+      "type": "conclusion",
+      "sentence": "The United States has a new president called Donald Trump."
+     },
+     {
+      "type": "conclusion",
+      "sentence": "The United States has a previous president called Joe Biden."
+     },
+     {
+      "type": "conclusion",
+      "sentence": "The United States had a president called Donald Trump."
+     }
+    ]
+   ]
+  }
+ ],
+ "blocks": {
+  "8": {
+   "expectedLines": 107,
+   "matchedLines": 107,
+   "presentAnyOrder": 107,
+   "extraLines": 0,
+   "pass": true
+  },
+  "9": {
+   "expectedLines": 420,
+   "matchedLines": 420,
+   "presentAnyOrder": 420,
+   "extraLines": 0,
+   "pass": true
+  }
+ },
+ "heldout": [
+  {
+   "id": "H1",
+   "pass": true,
+   "checks": [
+    {
+     "after": 0,
+     "type": "conclusion",
+     "sentence": "Mary has a dog called Rex.",
+     "pass": true
+    },
+    {
+     "after": 1,
+     "type": "conclusion",
+     "sentence": "Tom is a cat of Mary.",
+     "pass": true
+    }
+   ],
+   "outputs": [
+    [
+     {
+      "type": "conclusion",
+      "sentence": "Mary has a dog called Rex."
+     }
+    ],
+    [
+     {
+      "type": "conclusion",
+      "sentence": "Tom is a cat of Mary."
+     }
+    ]
+   ]
+  },
+  {
+   "id": "H2",
+   "pass": true,
+   "checks": [
+    {
+     "after": 0,
+     "type": "conclusion",
+     "sentence": "An attic is part of every house.",
+     "pass": true
+    },
+    {
+     "after": 1,
+     "type": "conclusion",
+     "sentence": "Every kit has an umbrella.",
+     "pass": true
+    }
+   ],
+   "outputs": [
+    [
+     {
+      "type": "conclusion",
+      "sentence": "An attic is part of every house."
+     }
+    ],
+    [
+     {
+      "type": "conclusion",
+      "sentence": "Every kit has an umbrella."
+     }
+    ]
+   ]
+  },
+  {
+   "id": "H3",
+   "pass": true,
+   "checks": [
+    {
+     "after": 0,
+     "type": "conclusion",
+     "sentence": "A melting point is characteristic for every kind of metal.",
+     "pass": true
+    },
+    {
+     "after": 1,
+     "type": "conclusion",
+     "sentence": "Every kind of cheese has a specific odor.",
+     "pass": true
+    }
+   ],
+   "outputs": [
+    [
+     {
+      "type": "conclusion",
+      "sentence": "A melting point is characteristic for every kind of metal."
+     }
+    ],
+    [
+     {
+      "type": "conclusion",
+      "sentence": "Every kind of cheese has a specific odor."
+     }
+    ]
+   ]
+  },
+  {
+   "id": "H4",
+   "pass": true,
+   "checks": [
+    {
+     "after": 0,
+     "type": "conclusion",
+     "sentence": "A thumb, a palm and a finger are part of every hand.",
+     "pass": true
+    }
+   ],
+   "outputs": [
+    [
+     {
+      "type": "conclusion",
+      "sentence": "A thumb, a palm and a finger are part of every hand."
+     }
+    ]
+   ]
+  },
+  {
+   "id": "H5-6",
+   "pass": true,
+   "checks": [
+    {
+     "after": 1,
+     "type": "conclusion",
+     "sentence": "Zoe is part of a team.",
+     "pass": true
+    },
+    {
+     "after": 1,
+     "type": "assumption",
+     "sentence": "Zoe has probably a player.",
+     "pass": true
+    },
+    {
+     "after": 2,
+     "type": "assumption",
+     "sentence": "Liam is probably a player.",
+     "pass": true
+    },
+    {
+     "after": 2,
+     "type": "assumption",
+     "sentence": "Liam is probably part of a team.",
+     "pass": true
+    }
+   ],
+   "outputs": [
+    [
+     {
+      "type": "conclusion",
+      "sentence": "A coach and a player are part of every team."
+     }
+    ],
+    [
+     {
+      "type": "conclusion",
+      "sentence": "Zoe is part of a team."
+     },
+     {
+      "type": "assumption",
+      "sentence": "Zoe has probably a player."
+     }
+    ],
+    [
+     {
+      "type": "assumption",
+      "sentence": "Liam is probably a player."
+     },
+     {
+      "type": "assumption",
+      "sentence": "Liam is probably part of a team."
+     }
+    ]
+   ]
+  },
+  {
+   "id": "H7",
+   "pass": true,
+   "checks": [
+    {
+     "after": 1,
+     "type": "conclusion",
+     "sentence": "Kim and Lee have 12 eggs together.",
+     "pass": true
+    }
+   ],
+   "outputs": [
+    [
+     {
+      "type": "notice",
+      "sentence": "You have entered plural noun \"eggs\", which was unknown to me."
+     }
+    ],
+    [
+     {
+      "type": "conclusion",
+      "sentence": "Kim and Lee have 12 eggs together."
+     }
+    ]
+   ]
+  },
+  {
+   "id": "H8-9",
+   "pass": true,
+   "checks": [
+    {
+     "after": 1,
+     "type": "conclusion",
+     "sentence": "Ted and Bob are uncle [plural of 'uncle' is unknown].",
+     "pass": true
+    },
+    {
+     "after": 1,
+     "type": "conclusion",
+     "sentence": "Sam has 2 uncle [plural of 'uncle' is unknown], called Bob and Ted.",
+     "pass": true
+    }
+   ],
+   "outputs": [
+    [
+     {
+      "type": "conclusion",
+      "sentence": "Sam has an uncle called Bob."
+     }
+    ],
+    [
+     {
+      "type": "conclusion",
+      "sentence": "Sam has 2 uncle [plural of 'uncle' is unknown], called Bob and Ted."
+     },
+     {
+      "type": "conclusion",
+      "sentence": "Ted and Bob are uncle [plural of 'uncle' is unknown]."
+     }
+    ]
+   ]
+  },
+  {
+   "id": "H10-11",
+   "pass": true,
+   "checks": [
+    {
+     "after": 0,
+     "type": "conclusion",
+     "sentence": "Troy has no captain anymore.",
+     "pass": true
+    },
+    {
+     "after": 0,
+     "type": "conclusion",
+     "sentence": "Troy had a captain called Max.",
+     "pass": true
+    },
+    {
+     "after": 1,
+     "type": "conclusion",
+     "sentence": "Max was a sailor.",
+     "pass": true
+    }
+   ],
+   "outputs": [
+    [
+     {
+      "type": "conclusion",
+      "sentence": "Troy has no captain anymore."
+     },
+     {
+      "type": "conclusion",
+      "sentence": "Troy had a captain called Max."
+     }
+    ],
+    [
+     {
+      "type": "conclusion",
+      "sentence": "Max was a sailor."
+     }
+    ]
+   ]
+  },
+  {
+   "id": "H12-13",
+   "pass": true,
+   "checks": [
+    {
+     "after": 1,
+     "type": "conflict",
+     "sentence": "Every vehicle is a car or a truck.",
+     "pass": true
+    },
+    {
+     "after": 2,
+     "type": "question",
+     "sentence": "Is Kit a car or a truck?",
+     "pass": true
+    },
+    {
+     "after": 3,
+     "type": "answered",
+     "sentence": "Is Kit a car or a truck?",
+     "pass": true
+    },
+    {
+     "after": 3,
+     "type": "conclusion",
+     "sentence": "Kit is a truck.",
+     "pass": true
+    }
+   ],
+   "outputs": [
+    [
+     {
+      "type": "assumption",
+      "sentence": "A car is probably not a truck."
+     },
+     {
+      "type": "assumption",
+      "sentence": "A truck is probably not a car."
+     }
+    ],
+    [
+     {
+      "type": "conflict",
+      "sentence": "Every vehicle is a car or a truck."
+     }
+    ],
+    [
+     {
+      "type": "question",
+      "sentence": "Is Kit a car or a truck?"
+     }
+    ],
+    [
+     {
+      "type": "answered",
+      "sentence": "Is Kit a car or a truck?"
+     },
+     {
+      "type": "conclusion",
+      "sentence": "Kit is a truck."
+     }
+    ]
+   ]
+  },
+  {
+   "id": "H14",
+   "pass": true,
+   "checks": [
+    {
+     "after": 1,
+     "type": "conclusion",
+     "sentence": "The Rotary Club has a new chair called Bo Ray.",
+     "pass": true
+    },
+    {
+     "after": 1,
+     "type": "conclusion",
+     "sentence": "The Rotary Club has a previous chair called Ann Lee.",
+     "pass": true
+    }
+   ],
+   "outputs": [
+    [
+     {
+      "type": "conclusion",
+      "sentence": "The Rotary Club has a chair called Ann Lee."
+     }
+    ],
+    [
+     {
+      "type": "conclusion",
+      "sentence": "The Rotary Club has a new chair called Bo Ray."
+     },
+     {
+      "type": "conclusion",
+      "sentence": "The Rotary Club has a previous chair called Ann Lee."
+     }
+    ]
+   ]
+  },
+  {
+   "id": "H11",
+   "pass": true,
+   "checks": [
+    {
+     "after": 1,
+     "type": "conclusion",
+     "sentence": "Tom and Ann have 3 pears together.",
+     "pass": true
+    }
+   ],
+   "outputs": [
+    [],
+    [
+     {
+      "type": "conclusion",
+      "sentence": "Tom and Ann have 3 pears together."
+     },
+     {
+      "type": "notice",
+      "sentence": "You have entered plural noun \"pears\", which was unknown to me."
+     }
+    ]
+   ]
+  },
+  {
+   "id": "H12",
+   "pass": true,
+   "checks": [
+    {
+     "after": 1,
+     "type": "assumption",
+     "sentence": "A girl is probably not a boy.",
+     "pass": true
+    },
+    {
+     "forbid": "^Is Tom ",
+     "after": 1,
+     "pass": true,
+     "generated": []
+    }
+   ],
+   "outputs": [
+    [
+     {
+      "type": "conclusion",
+      "sentence": "Ann has a pupil called Tom."
+     }
+    ],
+    [
+     {
+      "type": "assumption",
+      "sentence": "A girl is probably not a boy."
+     },
+     {
+      "type": "assumption",
+      "sentence": "A boy is probably not a girl."
+     }
+    ]
+   ]
+  },
+  {
+   "id": "H13",
+   "pass": true,
+   "checks": [
+    {
+     "after": 1,
+     "type": "question",
+     "sentence": "Is Tom a girl or a boy?",
+     "pass": true
+    }
+   ],
+   "outputs": [
+    [
+     {
+      "type": "conclusion",
+      "sentence": "Tom is a pupil of Ann."
+     }
+    ],
+    [
+     {
+      "type": "assumption",
+      "sentence": "A girl is probably not a boy."
+     },
+     {
+      "type": "assumption",
+      "sentence": "A boy is probably not a girl."
+     },
+     {
+      "type": "question",
+      "sentence": "Is Tom a girl or a boy?"
+     }
+    ]
+   ]
+  },
+  {
+   "id": "H14",
+   "pass": true,
+   "checks": [
+    {
+     "after": 1,
+     "type": "question",
+     "sentence": "Is Rex a cat or a dog?",
+     "pass": true
+    }
+   ],
+   "outputs": [
+    [
+     {
+      "type": "assumption",
+      "sentence": "A cat is probably not a dog."
+     },
+     {
+      "type": "assumption",
+      "sentence": "A dog is probably not a cat."
+     }
+    ],
+    [
+     {
+      "type": "question",
+      "sentence": "Is Rex a cat or a dog?"
+     }
+    ]
+   ]
+  },
+  {
+   "id": "H15",
+   "pass": true,
+   "checks": [
+    {
+     "after": 5,
+     "type": "conclusion",
+     "sentence": "Arthur is not a nun.",
+     "pass": true
+    },
+    {
+     "after": 5,
+     "type": "conclusion",
+     "sentence": "Arthur is not a queen.",
+     "pass": true
+    },
+    {
+     "after": 5,
+     "type": "conclusion",
+     "sentence": "Arthur is not a woman.",
+     "pass": true
+    },
+    {
+     "order": [
+      "Arthur is not a nun.",
+      "Arthur is not a queen.",
+      "Arthur is not a woman."
+     ],
+     "after": 5,
+     "pass": true,
+     "generated": [
+      "Arthur is a man.",
+      "Arthur is not a nun.",
+      "Arthur is not a queen.",
+      "Arthur is not feminine.",
+      "Arthur is not a woman.",
+      "Arthur is masculine."
+     ]
+    }
+   ],
+   "outputs": [
+    [
+     {
+      "type": "conclusion",
+      "sentence": "Every woman is not masculine."
+     }
+    ],
+    [
+     {
+      "type": "conclusion",
+      "sentence": "Every man is not feminine."
+     },
+     {
+      "type": "conclusion",
+      "sentence": "Every man is not a woman."
+     },
+     {
+      "type": "conclusion",
+      "sentence": "Every woman is not a man."
+     }
+    ],
+    [
+     {
+      "type": "conclusion",
+      "sentence": "Every king is masculine."
+     },
+     {
+      "type": "conclusion",
+      "sentence": "Every king is not feminine."
+     },
+     {
+      "type": "conclusion",
+      "sentence": "Every king is not a woman."
+     },
+     {
+      "type": "conclusion",
+      "sentence": "Every woman is not a king."
+     }
+    ],
+    [
+     {
+      "type": "conclusion",
+      "sentence": "Every queen is feminine."
+     },
+     {
+      "type": "conclusion",
+      "sentence": "Every queen is not a king."
+     },
+     {
+      "type": "conclusion",
+      "sentence": "Every queen is not a man."
+     },
+     {
+      "type": "conclusion",
+      "sentence": "Every queen is not masculine."
+     },
+     {
+      "type": "conclusion",
+      "sentence": "Every king is not a queen."
+     },
+     {
+      "type": "conclusion",
+      "sentence": "Every man is not a queen."
+     }
+    ],
+    [
+     {
+      "type": "conclusion",
+      "sentence": "Every nun is not masculine."
+     },
+     {
+      "type": "conclusion",
+      "sentence": "Every nun is not a king."
+     },
+     {
+      "type": "conclusion",
+      "sentence": "Every nun is not a man."
+     },
+     {
+      "type": "conclusion",
+      "sentence": "Every king is not a nun."
+     },
+     {
+      "type": "conclusion",
+      "sentence": "Every man is not a nun."
+     }
+    ],
+    [
+     {
+      "type": "conclusion",
+      "sentence": "Arthur is a man."
+     },
+     {
+      "type": "conclusion",
+      "sentence": "Arthur is not a nun."
+     },
+     {
+      "type": "conclusion",
+      "sentence": "Arthur is not a queen."
+     },
+     {
+      "type": "conclusion",
+      "sentence": "Arthur is not feminine."
+     },
+     {
+      "type": "conclusion",
+      "sentence": "Arthur is not a woman."
+     },
+     {
+      "type": "conclusion",
+      "sentence": "Arthur is masculine."
+     }
+    ]
+   ]
+  },
+  {
+   "id": "H16",
+   "pass": true,
+   "checks": [
+    {
+     "after": 5,
+     "type": "assumption",
+     "sentence": "Victoria is possibly a queen.",
+     "pass": true
+    },
+    {
+     "after": 5,
+     "type": "assumption",
+     "sentence": "Victoria is possibly not a king.",
+     "pass": true
+    },
+    {
+     "after": 5,
+     "type": "assumption",
+     "sentence": "Victoria is possibly a woman.",
+     "pass": true
+    },
+    {
+     "after": 5,
+     "type": "assumption",
+     "sentence": "Victoria is possibly feminine.",
+     "pass": true
+    },
+    {
+     "order": [
+      "Victoria is possibly a queen.",
+      "Victoria is possibly not a king.",
+      "Victoria is possibly a woman.",
+      "Victoria is possibly feminine."
+     ],
+     "after": 5,
+     "pass": true,
+     "generated": [
+      "Victoria is possibly a queen.",
+      "Victoria is possibly not a king.",
+      "Victoria is possibly not a man.",
+      "Victoria is possibly not masculine.",
+      "Victoria is possibly a woman.",
+      "Victoria is possibly feminine."
+     ]
+    }
+   ],
+   "outputs": [
+    [
+     {
+      "type": "conclusion",
+      "sentence": "Every woman is not masculine."
+     }
+    ],
+    [
+     {
+      "type": "conclusion",
+      "sentence": "Every man is not feminine."
+     },
+     {
+      "type": "conclusion",
+      "sentence": "Every man is not a woman."
+     },
+     {
+      "type": "conclusion",
+      "sentence": "Every woman is not a man."
+     }
+    ],
+    [
+     {
+      "type": "conclusion",
+      "sentence": "Every king is masculine."
+     },
+     {
+      "type": "conclusion",
+      "sentence": "Every king is not feminine."
+     },
+     {
+      "type": "conclusion",
+      "sentence": "Every king is not a woman."
+     },
+     {
+      "type": "conclusion",
+      "sentence": "Every woman is not a king."
+     }
+    ],
+    [
+     {
+      "type": "conclusion",
+      "sentence": "Every queen is feminine."
+     },
+     {
+      "type": "conclusion",
+      "sentence": "Every queen is not a king."
+     },
+     {
+      "type": "conclusion",
+      "sentence": "Every queen is not a man."
+     },
+     {
+      "type": "conclusion",
+      "sentence": "Every queen is not masculine."
+     },
+     {
+      "type": "conclusion",
+      "sentence": "Every king is not a queen."
+     },
+     {
+      "type": "conclusion",
+      "sentence": "Every man is not a queen."
+     }
+    ],
+    [
+     {
+      "type": "conclusion",
+      "sentence": "Every monarch is a man or a woman."
+     },
+     {
+      "type": "conclusion",
+      "sentence": "Every monarch is masculine or feminine."
+     },
+     {
+      "type": "assumption",
+      "sentence": "A queen is probably a monarch."
+     },
+     {
+      "type": "assumption",
+      "sentence": "A king is probably a monarch."
+     },
+     {
+      "type": "assumption",
+      "sentence": "A man is probably a monarch."
+     },
+     {
+      "type": "assumption",
+      "sentence": "A woman is probably a monarch."
+     }
+    ],
+    [
+     {
+      "type": "assumption",
+      "sentence": "Victoria is possibly a queen."
+     },
+     {
+      "type": "assumption",
+      "sentence": "Victoria is possibly not a king."
+     },
+     {
+      "type": "assumption",
+      "sentence": "Victoria is possibly not a man."
+     },
+     {
+      "type": "assumption",
+      "sentence": "Victoria is possibly not masculine."
+     },
+     {
+      "type": "assumption",
+      "sentence": "Victoria is possibly a woman."
+     },
+     {
+      "type": "assumption",
+      "sentence": "Victoria is possibly feminine."
+     }
+    ]
+   ]
+  },
+  {
+   "id": "H17",
+   "pass": true,
+   "checks": [
+    {
+     "after": 6,
+     "type": "assumption",
+     "sentence": "Victoria is possibly not a king. Because:",
+     "pass": true
+    },
+    {
+     "after": 6,
+     "type": "assumption",
+     "sentence": "- Every queen is not a king.",
+     "pass": true
+    },
+    {
+     "after": 6,
+     "type": "assumption",
+     "sentence": "- Every woman is not a king.",
+     "pass": true
+    },
+    {
+     "after": 6,
+     "type": "assumption",
+     "sentence": "- Every king is not feminine.",
+     "pass": true
+    },
+    {
+     "order": [
+      "Victoria is possibly not a king. Because:",
+      "- Every queen is not a king.",
+      "- Every woman is not a king.",
+      "- Every king is not feminine."
+     ],
+     "after": 6,
+     "pass": true,
+     "generated": [
+      "Victoria is possibly a queen. Because:",
+      "- Victoria is a monarch.",
+      "- Every monarch is a king or a queen.",
+      "- Proper noun \"Victoria\" is probably feminine.",
+      "Victoria is possibly not a king. Because:",
+      "- Victoria is possibly a queen.",
+      "- Every queen is not a king.",
+      "and:",
+      "- Victoria is possibly a woman.",
+      "- Every woman is not a king.",
+      "and:",
+      "- Victoria is possibly feminine.",
+      "- Every king is not feminine.",
+      "Victoria is possibly not a man. Because:",
+      "- Victoria is possibly a queen.",
+      "- Every queen is not a man.",
+      "and:",
+      "- Victoria is possibly a woman.",
+      "- Every woman is not a man.",
+      "and:",
+      "- Victoria is possibly feminine.",
+      "- Every man is not feminine.",
+      "Victoria is possibly not masculine. Because:",
+      "- Victoria is possibly a queen.",
+      "- Every queen is not masculine.",
+      "and:",
+      "- Victoria is possibly a woman.",
+      "- Every woman is not masculine.",
+      "Victoria is possibly a woman. Because:",
+      "- Victoria is possibly a queen.",
+      "- Every queen is a woman.",
+      "and:",
+      "- Victoria is a monarch.",
+      "- Every monarch is a man or a woman.",
+      "- Proper noun \"Victoria\" is probably feminine.",
+      "Victoria is possibly feminine. Because:",
+      "- Victoria is possibly a queen.",
+      "- Every queen is feminine.",
+      "and:",
+      "- Victoria is possibly a woman.",
+      "- Every woman is feminine."
+     ]
+    }
+   ],
+   "outputs": [
+    [
+     {
+      "type": "conclusion",
+      "sentence": "Every woman is not masculine."
+     }
+    ],
+    [
+     {
+      "type": "conclusion",
+      "sentence": "Every man is not feminine."
+     },
+     {
+      "type": "conclusion",
+      "sentence": "Every man is not a woman."
+     },
+     {
+      "type": "conclusion",
+      "sentence": "Every woman is not a man."
+     }
+    ],
+    [
+     {
+      "type": "conclusion",
+      "sentence": "Every king is masculine."
+     },
+     {
+      "type": "conclusion",
+      "sentence": "Every king is not feminine."
+     },
+     {
+      "type": "conclusion",
+      "sentence": "Every king is not a woman."
+     },
+     {
+      "type": "conclusion",
+      "sentence": "Every woman is not a king."
+     }
+    ],
+    [
+     {
+      "type": "conclusion",
+      "sentence": "Every queen is feminine."
+     },
+     {
+      "type": "conclusion",
+      "sentence": "Every queen is not a king."
+     },
+     {
+      "type": "conclusion",
+      "sentence": "Every queen is not a man."
+     },
+     {
+      "type": "conclusion",
+      "sentence": "Every queen is not masculine."
+     },
+     {
+      "type": "conclusion",
+      "sentence": "Every king is not a queen."
+     },
+     {
+      "type": "conclusion",
+      "sentence": "Every man is not a queen."
+     }
+    ],
+    [
+     {
+      "type": "conclusion",
+      "sentence": "Every monarch is a man or a woman."
+     },
+     {
+      "type": "conclusion",
+      "sentence": "Every monarch is masculine or feminine."
+     },
+     {
+      "type": "assumption",
+      "sentence": "A queen is probably a monarch."
+     },
+     {
+      "type": "assumption",
+      "sentence": "A king is probably a monarch."
+     },
+     {
+      "type": "assumption",
+      "sentence": "A man is probably a monarch."
+     },
+     {
+      "type": "assumption",
+      "sentence": "A woman is probably a monarch."
+     }
+    ],
+    [
+     {
+      "type": "assumption",
+      "sentence": "Victoria is possibly a queen."
+     },
+     {
+      "type": "assumption",
+      "sentence": "Victoria is possibly not a king."
+     },
+     {
+      "type": "assumption",
+      "sentence": "Victoria is possibly not a man."
+     },
+     {
+      "type": "assumption",
+      "sentence": "Victoria is possibly not masculine."
+     },
+     {
+      "type": "assumption",
+      "sentence": "Victoria is possibly a woman."
+     },
+     {
+      "type": "assumption",
+      "sentence": "Victoria is possibly feminine."
+     }
+    ],
+    [
+     {
+      "type": "assumption",
+      "sentence": "Victoria is possibly a queen. Because:"
+     },
+     {
+      "type": "assumption",
+      "sentence": "- Victoria is a monarch."
+     },
+     {
+      "type": "assumption",
+      "sentence": "- Every monarch is a king or a queen."
+     },
+     {
+      "type": "assumption",
+      "sentence": "- Proper noun \"Victoria\" is probably feminine."
+     },
+     {
+      "type": "assumption",
+      "sentence": "Victoria is possibly not a king. Because:"
+     },
+     {
+      "type": "assumption",
+      "sentence": "- Victoria is possibly a queen."
+     },
+     {
+      "type": "assumption",
+      "sentence": "- Every queen is not a king."
+     },
+     {
+      "type": "assumption",
+      "sentence": "and:"
+     },
+     {
+      "type": "assumption",
+      "sentence": "- Victoria is possibly a woman."
+     },
+     {
+      "type": "assumption",
+      "sentence": "- Every woman is not a king."
+     },
+     {
+      "type": "assumption",
+      "sentence": "and:"
+     },
+     {
+      "type": "assumption",
+      "sentence": "- Victoria is possibly feminine."
+     },
+     {
+      "type": "assumption",
+      "sentence": "- Every king is not feminine."
+     },
+     {
+      "type": "assumption",
+      "sentence": "Victoria is possibly not a man. Because:"
+     },
+     {
+      "type": "assumption",
+      "sentence": "- Victoria is possibly a queen."
+     },
+     {
+      "type": "assumption",
+      "sentence": "- Every queen is not a man."
+     },
+     {
+      "type": "assumption",
+      "sentence": "and:"
+     },
+     {
+      "type": "assumption",
+      "sentence": "- Victoria is possibly a woman."
+     },
+     {
+      "type": "assumption",
+      "sentence": "- Every woman is not a man."
+     },
+     {
+      "type": "assumption",
+      "sentence": "and:"
+     },
+     {
+      "type": "assumption",
+      "sentence": "- Victoria is possibly feminine."
+     },
+     {
+      "type": "assumption",
+      "sentence": "- Every man is not feminine."
+     },
+     {
+      "type": "assumption",
+      "sentence": "Victoria is possibly not masculine. Because:"
+     },
+     {
+      "type": "assumption",
+      "sentence": "- Victoria is possibly a queen."
+     },
+     {
+      "type": "assumption",
+      "sentence": "- Every queen is not masculine."
+     },
+     {
+      "type": "assumption",
+      "sentence": "and:"
+     },
+     {
+      "type": "assumption",
+      "sentence": "- Victoria is possibly a woman."
+     },
+     {
+      "type": "assumption",
+      "sentence": "- Every woman is not masculine."
+     },
+     {
+      "type": "assumption",
+      "sentence": "Victoria is possibly a woman. Because:"
+     },
+     {
+      "type": "assumption",
+      "sentence": "- Victoria is possibly a queen."
+     },
+     {
+      "type": "assumption",
+      "sentence": "- Every queen is a woman."
+     },
+     {
+      "type": "assumption",
+      "sentence": "and:"
+     },
+     {
+      "type": "assumption",
+      "sentence": "- Victoria is a monarch."
+     },
+     {
+      "type": "assumption",
+      "sentence": "- Every monarch is a man or a woman."
+     },
+     {
+      "type": "assumption",
+      "sentence": "- Proper noun \"Victoria\" is probably feminine."
+     },
+     {
+      "type": "assumption",
+      "sentence": "Victoria is possibly feminine. Because:"
+     },
+     {
+      "type": "assumption",
+      "sentence": "- Victoria is possibly a queen."
+     },
+     {
+      "type": "assumption",
+      "sentence": "- Every queen is feminine."
+     },
+     {
+      "type": "assumption",
+      "sentence": "and:"
+     },
+     {
+      "type": "assumption",
+      "sentence": "- Victoria is possibly a woman."
+     },
+     {
+      "type": "assumption",
+      "sentence": "- Every woman is feminine."
+     }
+    ]
+   ]
+  },
+  {
+   "id": "H18",
+   "pass": true,
+   "checks": [
+    {
+     "after": 5,
+     "type": "conclusion",
+     "sentence": "Arthur was not a woman. Because:",
+     "pass": true
+    },
+    {
+     "after": 5,
+     "type": "conclusion",
+     "sentence": "Arthur was masculine. Because:",
+     "pass": true
+    },
+    {
+     "after": 5,
+     "type": "conclusion",
+     "sentence": "Arthur was not feminine. Because:",
+     "pass": true
+    },
+    {
+     "after": 5,
+     "type": "conclusion",
+     "sentence": "Arthur was a man. Because:",
+     "pass": true
+    },
+    {
+     "order": [
+      "Arthur was not a woman. Because:",
+      "Arthur was masculine. Because:",
+      "Arthur was not feminine. Because:",
+      "Arthur was a man. Because:"
+     ],
+     "after": 5,
+     "pass": true,
+     "generated": [
+      "Arthur was not a woman. Because:",
+      "- Arthur was a man.",
+      "- Every man is not a woman.",
+      "and:",
+      "- Arthur was masculine.",
+      "- Every woman is not masculine.",
+      "and:",
+      "- Arthur was a king.",
+      "- Every king is not a woman.",
+      "Arthur was masculine. Because:",
+      "- Arthur was a man.",
+      "- Every man is masculine.",
+      "and:",
+      "- Arthur was a king.",
+      "- Every king is masculine.",
+      "Arthur was not feminine. Because:",
+      "- Arthur was a man.",
+      "- Every man is not feminine.",
+      "and:",
+      "- Arthur was a king.",
+      "- Every king is not feminine.",
+      "Arthur was a man. Because:",
+      "- Arthur was a king.",
+      "- Every king is a man.",
+      "Arthur was probably a person. Because:",
+      "- Arthur was a man.",
+      "- A man is probably a person.",
+      "and:",
+      "- Arthur was a king.",
+      "- A king is probably a person."
+     ]
+    }
+   ],
+   "outputs": [
+    [
+     {
+      "type": "assumption",
+      "sentence": "A man is probably not a woman."
+     },
+     {
+      "type": "assumption",
+      "sentence": "A woman is probably not a man."
+     }
+    ],
+    [],
+    [
+     {
+      "type": "conclusion",
+      "sentence": "Arthur was a man."
+     },
+     {
+      "type": "assumption",
+      "sentence": "Arthur was probably not a woman."
+     }
+    ],
+    [
+     {
+      "type": "conclusion",
+      "sentence": "Every woman is not masculine."
+     }
+    ],
+    [
+     {
+      "type": "concluded",
+      "sentence": "Every man is not a woman."
+     },
+     {
+      "type": "concluded",
+      "sentence": "Every woman is not a man."
+     },
+     {
+      "type": "concluded",
+      "sentence": "Arthur was not a woman."
+     },
+     {
+      "type": "conclusion",
+      "sentence": "Every man is not feminine."
+     },
+     {
+      "type": "conclusion",
+      "sentence": "Every woman is not a king."
+     },
+     {
+      "type": "conclusion",
+      "sentence": "Every king is masculine."
+     },
+     {
+      "type": "conclusion",
+      "sentence": "Every king is not feminine."
+     },
+     {
+      "type": "conclusion",
+      "sentence": "Every king is not a woman."
+     },
+     {
+      "type": "conclusion",
+      "sentence": "Every person is masculine or feminine."
+     },
+     {
+      "type": "conclusion",
+      "sentence": "Arthur was masculine."
+     },
+     {
+      "type": "conclusion",
+      "sentence": "Arthur was not feminine."
+     },
+     {
+      "type": "assumption",
+      "sentence": "A man is probably a person."
+     },
+     {
+      "type": "assumption",
+      "sentence": "A woman is probably a person."
+     },
+     {
+      "type": "assumption",
+      "sentence": "A king is probably a person."
+     },
+     {
+      "type": "assumption",
+      "sentence": "Arthur was probably a person."
+     }
+    ],
+    [
+     {
+      "type": "conclusion",
+      "sentence": "Arthur was not a woman. Because:"
+     },
+     {
+      "type": "conclusion",
+      "sentence": "- Arthur was a man."
+     },
+     {
+      "type": "conclusion",
+      "sentence": "- Every man is not a woman."
+     },
+     {
+      "type": "conclusion",
+      "sentence": "and:"
+     },
+     {
+      "type": "conclusion",
+      "sentence": "- Arthur was masculine."
+     },
+     {
+      "type": "conclusion",
+      "sentence": "- Every woman is not masculine."
+     },
+     {
+      "type": "conclusion",
+      "sentence": "and:"
+     },
+     {
+      "type": "conclusion",
+      "sentence": "- Arthur was a king."
+     },
+     {
+      "type": "conclusion",
+      "sentence": "- Every king is not a woman."
+     },
+     {
+      "type": "conclusion",
+      "sentence": "Arthur was masculine. Because:"
+     },
+     {
+      "type": "conclusion",
+      "sentence": "- Arthur was a man."
+     },
+     {
+      "type": "conclusion",
+      "sentence": "- Every man is masculine."
+     },
+     {
+      "type": "conclusion",
+      "sentence": "and:"
+     },
+     {
+      "type": "conclusion",
+      "sentence": "- Arthur was a king."
+     },
+     {
+      "type": "conclusion",
+      "sentence": "- Every king is masculine."
+     },
+     {
+      "type": "conclusion",
+      "sentence": "Arthur was not feminine. Because:"
+     },
+     {
+      "type": "conclusion",
+      "sentence": "- Arthur was a man."
+     },
+     {
+      "type": "conclusion",
+      "sentence": "- Every man is not feminine."
+     },
+     {
+      "type": "conclusion",
+      "sentence": "and:"
+     },
+     {
+      "type": "conclusion",
+      "sentence": "- Arthur was a king."
+     },
+     {
+      "type": "conclusion",
+      "sentence": "- Every king is not feminine."
+     },
+     {
+      "type": "conclusion",
+      "sentence": "Arthur was a man. Because:"
+     },
+     {
+      "type": "conclusion",
+      "sentence": "- Arthur was a king."
+     },
+     {
+      "type": "conclusion",
+      "sentence": "- Every king is a man."
+     },
+     {
+      "type": "assumption",
+      "sentence": "Arthur was probably a person. Because:"
+     },
+     {
+      "type": "assumption",
+      "sentence": "- Arthur was a man."
+     },
+     {
+      "type": "assumption",
+      "sentence": "- A man is probably a person."
+     },
+     {
+      "type": "assumption",
+      "sentence": "and:"
+     },
+     {
+      "type": "assumption",
+      "sentence": "- Arthur was a king."
+     },
+     {
+      "type": "assumption",
+      "sentence": "- A king is probably a person."
+     }
+    ]
+   ]
+  },
+  {
+   "id": "H19",
+   "pass": true,
+   "checks": [
+    {
+     "after": 6,
+     "type": "conclusion",
+     "sentence": "Arthur was not a princess. Because:",
+     "pass": true
+    },
+    {
+     "after": 6,
+     "type": "conclusion",
+     "sentence": "- Every man is not a princess.",
+     "pass": true
+    },
+    {
+     "after": 6,
+     "type": "conclusion",
+     "sentence": "- Every king is not a princess.",
+     "pass": true
+    },
+    {
+     "order": [
+      "Arthur was not a princess. Because:",
+      "- Every man is not a princess.",
+      "- Every king is not a princess."
+     ],
+     "after": 6,
+     "pass": true,
+     "generated": [
+      "Arthur was not a princess. Because:",
+      "- Arthur was a man.",
+      "- Every man is not a princess.",
+      "and:",
+      "- Arthur was a king.",
+      "- Every king is not a princess.",
+      "and:",
+      "- Arthur was masculine.",
+      "- Every princess is not masculine.",
+      "Arthur was masculine. Because:",
+      "- Arthur was a man.",
+      "- Every man is masculine.",
+      "and:",
+      "- Arthur was a king.",
+      "- Every king is masculine.",
+      "Arthur was not a woman. Because:",
+      "- Arthur was masculine.",
+      "- Every woman is not masculine.",
+      "and:",
+      "- Arthur was a man.",
+      "- Every man is not a woman.",
+      "and:",
+      "- Arthur was a king.",
+      "- Every king is not a woman.",
+      "Arthur was not feminine. Because:",
+      "- Arthur was a man.",
+      "- Every man is not feminine.",
+      "and:",
+      "- Arthur was a king.",
+      "- Every king is not feminine.",
+      "Arthur was a man. Because:",
+      "- Arthur was a king.",
+      "- Every king is a man."
+     ]
+    }
+   ],
+   "outputs": [
+    [],
+    [
+     {
+      "type": "conclusion",
+      "sentence": "Arthur was a man."
+     }
+    ],
+    [
+     {
+      "type": "conclusion",
+      "sentence": "Every woman is not masculine."
+     }
+    ],
+    [
+     {
+      "type": "conclusion",
+      "sentence": "Every man is not feminine."
+     },
+     {
+      "type": "conclusion",
+      "sentence": "Every man is not a woman."
+     },
+     {
+      "type": "conclusion",
+      "sentence": "Every woman is not a man."
+     },
+     {
+      "type": "conclusion",
+      "sentence": "Every woman is not a king."
+     },
+     {
+      "type": "conclusion",
+      "sentence": "Every king is masculine."
+     },
+     {
+      "type": "conclusion",
+      "sentence": "Every king is not feminine."
+     },
+     {
+      "type": "conclusion",
+      "sentence": "Every king is not a woman."
+     },
+     {
+      "type": "conclusion",
+      "sentence": "Arthur was masculine."
+     },
+     {
+      "type": "conclusion",
+      "sentence": "Arthur was not a woman."
+     },
+     {
+      "type": "conclusion",
+      "sentence": "Arthur was not feminine."
+     }
+    ],
+    [
+     {
+      "type": "conclusion",
+      "sentence": "Every girl is not masculine."
+     },
+     {
+      "type": "conclusion",
+      "sentence": "Every girl is not a man."
+     },
+     {
+      "type": "conclusion",
+      "sentence": "Every girl is not a king."
+     },
+     {
+      "type": "conclusion",
+      "sentence": "Every man is not a girl."
+     },
+     {
+      "type": "conclusion",
+      "sentence": "Every king is not a girl."
+     }
+    ],
+    [
+     {
+      "type": "conclusion",
+      "sentence": "Every princess is feminine."
+     },
+     {
+      "type": "conclusion",
+      "sentence": "Every princess is not masculine."
+     },
+     {
+      "type": "conclusion",
+      "sentence": "Every princess is not a man."
+     },
+     {
+      "type": "conclusion",
+      "sentence": "Every princess is not a king."
+     },
+     {
+      "type": "conclusion",
+      "sentence": "Every man is not a princess."
+     },
+     {
+      "type": "conclusion",
+      "sentence": "Arthur was not a princess."
+     },
+     {
+      "type": "conclusion",
+      "sentence": "Every king is not a princess."
+     },
+     {
+      "type": "assumption",
+      "sentence": "A girl is probably not a woman."
+     },
+     {
+      "type": "assumption",
+      "sentence": "A woman is probably not a girl."
+     }
+    ],
+    [
+     {
+      "type": "conclusion",
+      "sentence": "Arthur was not a princess. Because:"
+     },
+     {
+      "type": "conclusion",
+      "sentence": "- Arthur was a man."
+     },
+     {
+      "type": "conclusion",
+      "sentence": "- Every man is not a princess."
+     },
+     {
+      "type": "conclusion",
+      "sentence": "and:"
+     },
+     {
+      "type": "conclusion",
+      "sentence": "- Arthur was a king."
+     },
+     {
+      "type": "conclusion",
+      "sentence": "- Every king is not a princess."
+     },
+     {
+      "type": "conclusion",
+      "sentence": "and:"
+     },
+     {
+      "type": "conclusion",
+      "sentence": "- Arthur was masculine."
+     },
+     {
+      "type": "conclusion",
+      "sentence": "- Every princess is not masculine."
+     },
+     {
+      "type": "conclusion",
+      "sentence": "Arthur was masculine. Because:"
+     },
+     {
+      "type": "conclusion",
+      "sentence": "- Arthur was a man."
+     },
+     {
+      "type": "conclusion",
+      "sentence": "- Every man is masculine."
+     },
+     {
+      "type": "conclusion",
+      "sentence": "and:"
+     },
+     {
+      "type": "conclusion",
+      "sentence": "- Arthur was a king."
+     },
+     {
+      "type": "conclusion",
+      "sentence": "- Every king is masculine."
+     },
+     {
+      "type": "conclusion",
+      "sentence": "Arthur was not a woman. Because:"
+     },
+     {
+      "type": "conclusion",
+      "sentence": "- Arthur was masculine."
+     },
+     {
+      "type": "conclusion",
+      "sentence": "- Every woman is not masculine."
+     },
+     {
+      "type": "conclusion",
+      "sentence": "and:"
+     },
+     {
+      "type": "conclusion",
+      "sentence": "- Arthur was a man."
+     },
+     {
+      "type": "conclusion",
+      "sentence": "- Every man is not a woman."
+     },
+     {
+      "type": "conclusion",
+      "sentence": "and:"
+     },
+     {
+      "type": "conclusion",
+      "sentence": "- Arthur was a king."
+     },
+     {
+      "type": "conclusion",
+      "sentence": "- Every king is not a woman."
+     },
+     {
+      "type": "conclusion",
+      "sentence": "Arthur was not feminine. Because:"
+     },
+     {
+      "type": "conclusion",
+      "sentence": "- Arthur was a man."
+     },
+     {
+      "type": "conclusion",
+      "sentence": "- Every man is not feminine."
+     },
+     {
+      "type": "conclusion",
+      "sentence": "and:"
+     },
+     {
+      "type": "conclusion",
+      "sentence": "- Arthur was a king."
+     },
+     {
+      "type": "conclusion",
+      "sentence": "- Every king is not feminine."
+     },
+     {
+      "type": "conclusion",
+      "sentence": "Arthur was a man. Because:"
+     },
+     {
+      "type": "conclusion",
+      "sentence": "- Arthur was a king."
+     },
+     {
+      "type": "conclusion",
+      "sentence": "- Every king is a man."
+     }
+    ]
+   ]
+  },
+  {
+   "id": "H20",
+   "pass": true,
+   "checks": [
+    {
+     "after": 4,
+     "type": "conclusion",
+     "sentence": "Every queen is not a king. Because:",
+     "pass": true
+    },
+    {
+     "after": 4,
+     "type": "conclusion",
+     "sentence": "- Every woman is not a king.",
+     "pass": true
+    },
+    {
+     "after": 4,
+     "type": "conclusion",
+     "sentence": "- Every king is not feminine.",
+     "pass": true
+    },
+    {
+     "after": 4,
+     "type": "conclusion",
+     "sentence": "Every queen is not a man. Because:",
+     "pass": true
+    },
+    {
+     "after": 4,
+     "type": "conclusion",
+     "sentence": "- Every woman is not a man.",
+     "pass": true
+    },
+    {
+     "after": 4,
+     "type": "conclusion",
+     "sentence": "- Every man is not feminine.",
+     "pass": true
+    },
+    {
+     "order": [
+      "Every queen is not a king. Because:",
+      "- Every woman is not a king.",
+      "- Every king is not feminine.",
+      "Every queen is not a man. Because:",
+      "- Every woman is not a man.",
+      "- Every man is not feminine."
+     ],
+     "after": 4,
+     "pass": true,
+     "generated": [
+      "You have entered plural noun \"queens\", which was unknown to me.",
+      "Every queen is feminine. Because:",
+      "- Every queen is a woman.",
+      "- Every woman is feminine.",
+      "Every queen is not a king. Because:",
+      "- Every queen is a woman.",
+      "- Every woman is not a king.",
+      "and:",
+      "- Every queen is feminine.",
+      "- Every king is not feminine.",
+      "Every queen is not a man. Because:",
+      "- Every queen is a woman.",
+      "- Every woman is not a man.",
+      "and:",
+      "- Every queen is feminine.",
+      "- Every man is not feminine.",
+      "Every queen is not masculine. Because:",
+      "- Every queen is a woman.",
+      "- Every woman is not masculine."
+     ]
+    }
+   ],
+   "outputs": [
+    [
+     {
+      "type": "conclusion",
+      "sentence": "Every woman is not masculine."
+     }
+    ],
+    [
+     {
+      "type": "conclusion",
+      "sentence": "Every man is not feminine."
+     },
+     {
+      "type": "conclusion",
+      "sentence": "Every man is not a woman."
+     },
+     {
+      "type": "conclusion",
+      "sentence": "Every woman is not a man."
+     }
+    ],
+    [
+     {
+      "type": "conclusion",
+      "sentence": "Every king is masculine."
+     },
+     {
+      "type": "conclusion",
+      "sentence": "Every king is not feminine."
+     },
+     {
+      "type": "conclusion",
+      "sentence": "Every king is not a woman."
+     },
+     {
+      "type": "conclusion",
+      "sentence": "Every woman is not a king."
+     }
+    ],
+    [
+     {
+      "type": "conclusion",
+      "sentence": "Every queen is feminine."
+     },
+     {
+      "type": "conclusion",
+      "sentence": "Every queen is not a king."
+     },
+     {
+      "type": "conclusion",
+      "sentence": "Every queen is not a man."
+     },
+     {
+      "type": "conclusion",
+      "sentence": "Every queen is not masculine."
+     },
+     {
+      "type": "conclusion",
+      "sentence": "Every king is not a queen."
+     },
+     {
+      "type": "conclusion",
+      "sentence": "Every man is not a queen."
+     }
+    ],
+    [
+     {
+      "type": "notice",
+      "sentence": "You have entered plural noun \"queens\", which was unknown to me."
+     },
+     {
+      "type": "conclusion",
+      "sentence": "Every queen is feminine. Because:"
+     },
+     {
+      "type": "conclusion",
+      "sentence": "- Every queen is a woman."
+     },
+     {
+      "type": "conclusion",
+      "sentence": "- Every woman is feminine."
+     },
+     {
+      "type": "conclusion",
+      "sentence": "Every queen is not a king. Because:"
+     },
+     {
+      "type": "conclusion",
+      "sentence": "- Every queen is a woman."
+     },
+     {
+      "type": "conclusion",
+      "sentence": "- Every woman is not a king."
+     },
+     {
+      "type": "conclusion",
+      "sentence": "and:"
+     },
+     {
+      "type": "conclusion",
+      "sentence": "- Every queen is feminine."
+     },
+     {
+      "type": "conclusion",
+      "sentence": "- Every king is not feminine."
+     },
+     {
+      "type": "conclusion",
+      "sentence": "Every queen is not a man. Because:"
+     },
+     {
+      "type": "conclusion",
+      "sentence": "- Every queen is a woman."
+     },
+     {
+      "type": "conclusion",
+      "sentence": "- Every woman is not a man."
+     },
+     {
+      "type": "conclusion",
+      "sentence": "and:"
+     },
+     {
+      "type": "conclusion",
+      "sentence": "- Every queen is feminine."
+     },
+     {
+      "type": "conclusion",
+      "sentence": "- Every man is not feminine."
+     },
+     {
+      "type": "conclusion",
+      "sentence": "Every queen is not masculine. Because:"
+     },
+     {
+      "type": "conclusion",
+      "sentence": "- Every queen is a woman."
+     },
+     {
+      "type": "conclusion",
+      "sentence": "- Every woman is not masculine."
+     }
+    ]
+   ]
+  }
+ ],
+ "wordLeaks": [],
+ "blockDetail": {
+  "8": [
+   {
+    "input": "Every woman is feminine.",
+    "section": "My conclusions:",
+    "expected": 1,
+    "matched": 1,
+    "missing": [],
+    "outOfOrder": [],
+    "extra": [],
+    "expectedLines": [
+     "Every woman is not masculine."
+    ],
+    "producedLines": [
+     "Every woman is not masculine."
+    ]
+   },
+   {
+    "input": "Every man is masculine.",
+    "section": "My assumptions that have been concluded:",
+    "expected": 3,
+    "matched": 3,
+    "missing": [],
+    "outOfOrder": [],
+    "extra": [],
+    "expectedLines": [
+     "Every man is not a woman.",
+     "Every woman is not a man.",
+     "James was not a woman."
+    ],
+    "producedLines": [
+     "Every man is not a woman.",
+     "Every woman is not a man.",
+     "James was not a woman."
+    ]
+   },
+   {
+    "input": "Every man is masculine.",
+    "section": "My conclusions:",
+    "expected": 8,
+    "matched": 8,
+    "missing": [],
+    "outOfOrder": [],
+    "extra": [],
+    "expectedLines": [
+     "Every man is not feminine.",
+     "Every woman is not a father.",
+     "Every person is masculine or feminine.",
+     "Every father is masculine.",
+     "Every father is not feminine.",
+     "Every father is not a woman.",
+     "James was masculine.",
+     "James was not feminine."
+    ],
+    "producedLines": [
+     "Every man is not feminine.",
+     "Every woman is not a father.",
+     "Every person is masculine or feminine.",
+     "Every father is masculine.",
+     "Every father is not feminine.",
+     "Every father is not a woman.",
+     "James was masculine.",
+     "James was not feminine."
+    ]
+   },
+   {
+    "input": "Every man is masculine.",
+    "section": "My assumptions:",
+    "expected": 6,
+    "matched": 6,
+    "missing": [],
+    "outOfOrder": [],
+    "extra": [],
+    "expectedLines": [
+     "A man is probably a person.",
+     "A woman is probably a person.",
+     "Alex is probably masculine.",
+     "Alex is probably not feminine.",
+     "A father is probably a person.",
+     "James was probably a person."
+    ],
+    "producedLines": [
+     "A man is probably a person.",
+     "A woman is probably a person.",
+     "Alex is probably masculine.",
+     "Alex is probably not feminine.",
+     "A father is probably a person.",
+     "James was probably a person."
+    ]
+   },
+   {
+    "input": "Every mother is a woman.",
+    "section": "My conclusions:",
+    "expected": 7,
+    "matched": 7,
+    "missing": [],
+    "outOfOrder": [],
+    "extra": [],
+    "expectedLines": [
+     "Every mother is feminine.",
+     "Every mother is not a father.",
+     "Every mother is not masculine.",
+     "Every mother is not a man.",
+     "Every man is not a mother.",
+     "James was not a mother.",
+     "Every father is not a mother."
+    ],
+    "producedLines": [
+     "Every mother is feminine.",
+     "Every mother is not a father.",
+     "Every mother is not masculine.",
+     "Every mother is not a man.",
+     "Every man is not a mother.",
+     "James was not a mother.",
+     "Every father is not a mother."
+    ]
+   },
+   {
+    "input": "Every mother is a woman.",
+    "section": "My assumptions:",
+    "expected": 2,
+    "matched": 2,
+    "missing": [],
+    "outOfOrder": [],
+    "extra": [],
+    "expectedLines": [
+     "A mother is probably a person.",
+     "Alex is probably not a mother."
+    ],
+    "producedLines": [
+     "A mother is probably a person.",
+     "Alex is probably not a mother."
+    ]
+   },
+   {
+    "input": "Every parent is a father or a mother.",
+    "section": "My conclusions:",
+    "expected": 2,
+    "matched": 2,
+    "missing": [],
+    "outOfOrder": [],
+    "extra": [],
+    "expectedLines": [
+     "Every parent is a man or a woman.",
+     "Every parent is masculine or feminine."
+    ],
+    "producedLines": [
+     "Every parent is a man or a woman.",
+     "Every parent is masculine or feminine."
+    ]
+   },
+   {
+    "input": "Every parent is a father or a mother.",
+    "section": "My assumptions:",
+    "expected": 11,
+    "matched": 11,
+    "missing": [],
+    "outOfOrder": [],
+    "extra": [],
+    "expectedLines": [
+     "A parent is probably a person.",
+     "Anna is probably a person.",
+     "Anna is possibly a mother.",
+     "Anna is possibly not a father.",
+     "Anna is possibly not masculine.",
+     "Anna is possibly not a man.",
+     "Anna is possibly a woman.",
+     "Anna is possibly feminine.",
+     "John is probably a person.",
+     "Ronald is possibly a person.",
+     "Michael is probably a person."
+    ],
+    "producedLines": [
+     "A parent is probably a person.",
+     "Anna is probably a person.",
+     "Anna is possibly a mother.",
+     "Anna is possibly not a father.",
+     "Anna is possibly not masculine.",
+     "Anna is possibly not a man.",
+     "Anna is possibly a woman.",
+     "Anna is possibly feminine.",
+     "John is probably a person.",
+     "Ronald is possibly a person.",
+     "Michael is probably a person."
+    ]
+   },
+   {
+    "input": "Every parent is a father or a mother.",
+    "section": "My questions:",
+    "expected": 6,
+    "matched": 6,
+    "missing": [],
+    "outOfOrder": [],
+    "extra": [],
+    "expectedLines": [
+     "Is John masculine or feminine?",
+     "Is John a man or a woman?",
+     "Is Ronald masculine or feminine?",
+     "Is Ronald a man or a woman?",
+     "Is Michael masculine or feminine?",
+     "Is Michael a man or a woman?"
+    ],
+    "producedLines": [
+     "Is John masculine or feminine?",
+     "Is John a man or a woman?",
+     "Is Ronald masculine or feminine?",
+     "Is Ronald a man or a woman?",
+     "Is Michael masculine or feminine?",
+     "Is Michael a man or a woman?"
+    ]
+   },
+   {
+    "input": "Every girl is feminine.",
+    "section": "My conclusions:",
+    "expected": 5,
+    "matched": 5,
+    "missing": [],
+    "outOfOrder": [],
+    "extra": [],
+    "expectedLines": [
+     "Every girl is not masculine.",
+     "Every girl is not a man.",
+     "Every girl is not a father.",
+     "Every man is not a girl.",
+     "Every father is not a girl."
+    ],
+    "producedLines": [
+     "Every girl is not masculine.",
+     "Every girl is not a man.",
+     "Every girl is not a father.",
+     "Every man is not a girl.",
+     "Every father is not a girl."
+    ]
+   },
+   {
+    "input": "Every boy is masculine.",
+    "section": "My conclusions:",
+    "expected": 7,
+    "matched": 7,
+    "missing": [],
+    "outOfOrder": [],
+    "extra": [],
+    "expectedLines": [
+     "Every boy is not feminine.",
+     "Every boy is not a girl.",
+     "Every boy is not a mother.",
+     "Every boy is not a woman.",
+     "Every girl is not a boy.",
+     "Every mother is not a boy.",
+     "Every woman is not a boy."
+    ],
+    "producedLines": [
+     "Every boy is not feminine.",
+     "Every boy is not a girl.",
+     "Every boy is not a mother.",
+     "Every boy is not a woman.",
+     "Every girl is not a boy.",
+     "Every mother is not a boy.",
+     "Every woman is not a boy."
+    ]
+   },
+   {
+    "input": "Every son is a boy or a man.",
+    "section": "My conclusions:",
+    "expected": 13,
+    "matched": 13,
+    "missing": [],
+    "outOfOrder": [],
+    "extra": [],
+    "expectedLines": [
+     "Every son is masculine.",
+     "Every son is not feminine.",
+     "Every son is not a girl.",
+     "Every son is not a mother.",
+     "Every son is not a woman.",
+     "Every girl is not a son.",
+     "Every mother is not a son.",
+     "Every woman is not a son.",
+     "Paul is masculine.",
+     "Paul is not a girl.",
+     "Paul is not a mother.",
+     "Paul is not a woman.",
+     "Paul is not feminine."
+    ],
+    "producedLines": [
+     "Every son is masculine.",
+     "Every son is not feminine.",
+     "Every son is not a girl.",
+     "Every son is not a mother.",
+     "Every son is not a woman.",
+     "Every girl is not a son.",
+     "Every mother is not a son.",
+     "Every woman is not a son.",
+     "Paul is masculine.",
+     "Paul is not a girl.",
+     "Paul is not a mother.",
+     "Paul is not a woman.",
+     "Paul is not feminine."
+    ]
+   },
+   {
+    "input": "Every son is a boy or a man.",
+    "section": "My assumptions:",
+    "expected": 8,
+    "matched": 8,
+    "missing": [],
+    "outOfOrder": [],
+    "extra": [],
+    "expectedLines": [
+     "A son is probably a person.",
+     "Anna is possibly not a son.",
+     "A boy is probably not a man.",
+     "A boy is probably a person.",
+     "A man is probably not a boy.",
+     "Alex is possibly not a boy.",
+     "James was probably not a boy.",
+     "Paul is probably a person."
+    ],
+    "producedLines": [
+     "A son is probably a person.",
+     "Anna is possibly not a son.",
+     "A boy is probably not a man.",
+     "A boy is probably a person.",
+     "A man is probably not a boy.",
+     "Alex is possibly not a boy.",
+     "James was probably not a boy.",
+     "Paul is probably a person."
+    ]
+   },
+   {
+    "input": "Every daughter is a girl or a woman.",
+    "section": "My conclusions:",
+    "expected": 18,
+    "matched": 18,
+    "missing": [],
+    "outOfOrder": [],
+    "extra": [],
+    "expectedLines": [
+     "Every daughter is feminine.",
+     "Every daughter is not masculine.",
+     "Every daughter is not a son.",
+     "Every daughter is not a boy.",
+     "Every daughter is not a man.",
+     "Every daughter is not a father.",
+     "Every son is not a daughter.",
+     "Paul is not a daughter.",
+     "Every boy is not a daughter.",
+     "Every man is not a daughter.",
+     "James was not a daughter.",
+     "Every father is not a daughter.",
+     "Laura is feminine.",
+     "Laura is not a son.",
+     "Laura is not a boy.",
+     "Laura is not a man.",
+     "Laura is not a father.",
+     "Laura is not masculine."
+    ],
+    "producedLines": [
+     "Every daughter is feminine.",
+     "Every daughter is not masculine.",
+     "Every daughter is not a son.",
+     "Every daughter is not a boy.",
+     "Every daughter is not a man.",
+     "Every daughter is not a father.",
+     "Every son is not a daughter.",
+     "Paul is not a daughter.",
+     "Every boy is not a daughter.",
+     "Every man is not a daughter.",
+     "James was not a daughter.",
+     "Every father is not a daughter.",
+     "Laura is feminine.",
+     "Laura is not a son.",
+     "Laura is not a boy.",
+     "Laura is not a man.",
+     "Laura is not a father.",
+     "Laura is not masculine."
+    ]
+   },
+   {
+    "input": "Every daughter is a girl or a woman.",
+    "section": "My assumptions:",
+    "expected": 7,
+    "matched": 7,
+    "missing": [],
+    "outOfOrder": [],
+    "extra": [],
+    "expectedLines": [
+     "A daughter is probably a person.",
+     "Alex is probably not a daughter.",
+     "A girl is probably not a woman.",
+     "A girl is probably a person.",
+     "A woman is probably not a girl.",
+     "Anna is maybe not a girl.",
+     "Laura is probably a person."
+    ],
+    "producedLines": [
+     "A daughter is probably a person.",
+     "Alex is probably not a daughter.",
+     "A girl is probably not a woman.",
+     "A girl is probably a person.",
+     "A woman is probably not a girl.",
+     "Anna is maybe not a girl.",
+     "Laura is probably a person."
+    ]
+   },
+   {
+    "input": "Every daughter is a girl or a woman.",
+    "section": "My questions:",
+    "expected": 1,
+    "matched": 1,
+    "missing": [],
+    "outOfOrder": [],
+    "extra": [],
+    "expectedLines": [
+     "Is Laura a girl or a woman?"
+    ],
+    "producedLines": [
+     "Is Laura a girl or a woman?"
+    ]
+   },
+   {
+    "input": "Water has a boiling point of 100 degrees centigrade.",
+    "section": "My assumptions:",
+    "expected": 1,
+    "matched": 1,
+    "missing": [],
+    "outOfOrder": [],
+    "extra": [],
+    "expectedLines": [
+     "Water is probably a kind of liquid."
+    ],
+    "producedLines": [
+     "Water is probably a kind of liquid."
+    ]
+   },
+   {
+    "input": "Water vapor has a condensation point of 100 degrees centigrade.",
+    "section": "My assumptions:",
+    "expected": 1,
+    "matched": 1,
+    "missing": [],
+    "outOfOrder": [],
+    "extra": [],
+    "expectedLines": [
+     "Water vapor is probably a kind of gas."
+    ],
+    "producedLines": [
+     "Water vapor is probably a kind of gas."
+    ]
+   }
+  ],
+  "9": [
+   {
+    "input": "Display the justification report about parents.",
+    "section": "My conclusions:",
+    "expected": 14,
+    "matched": 14,
+    "missing": [],
+    "outOfOrder": [],
+    "extra": [],
+    "expectedLines": [
+     "Every parent is a man or a woman. Because:",
+     "- Every parent is a father or a mother.",
+     "- Every mother is a woman.",
+     "- Every father is a man.",
+     "Every parent is masculine or feminine. Because:",
+     "- Every parent is a man or a woman.",
+     "- Every woman is feminine.",
+     "- Every man is masculine.",
+     "and:",
+     "- Every parent is a father or a mother.",
+     "- Every mother is feminine.",
+     "- Every father is masculine.",
+     "A parent and a child are part of every family. Because:",
+     "- Every family has a parent and a child."
+    ],
+    "producedLines": [
+     "Every parent is a man or a woman. Because:",
+     "- Every parent is a father or a mother.",
+     "- Every mother is a woman.",
+     "- Every father is a man.",
+     "Every parent is masculine or feminine. Because:",
+     "- Every parent is a man or a woman.",
+     "- Every woman is feminine.",
+     "- Every man is masculine.",
+     "and:",
+     "- Every parent is a father or a mother.",
+     "- Every mother is feminine.",
+     "- Every father is masculine.",
+     "A parent and a child are part of every family. Because:",
+     "- Every family has a parent and a child."
+    ]
+   },
+   {
+    "input": "Display the justification report about parents.",
+    "section": "My assumptions:",
+    "expected": 8,
+    "matched": 8,
+    "missing": [],
+    "outOfOrder": [],
+    "extra": [],
+    "expectedLines": [
+     "A parent is probably a person. Because:",
+     "- Every parent is a man or a woman.",
+     "- A man is probably a person.",
+     "- A woman is probably a person.",
+     "and:",
+     "- Every parent is a father or a mother.",
+     "- A father is probably a person.",
+     "- A mother is probably a person."
+    ],
+    "producedLines": [
+     "A parent is probably a person. Because:",
+     "- Every parent is a man or a woman.",
+     "- A man is probably a person.",
+     "- A woman is probably a person.",
+     "and:",
+     "- Every parent is a father or a mother.",
+     "- A father is probably a person.",
+     "- A mother is probably a person."
+    ]
+   },
+   {
+    "input": "Display the justification report about persons.",
+    "section": "Notice:",
+    "expected": 1,
+    "matched": 1,
+    "missing": [],
+    "outOfOrder": [],
+    "extra": [],
+    "expectedLines": [
+     "You have entered plural noun \"persons\", which was unknown to me."
+    ],
+    "producedLines": [
+     "You have entered plural noun \"persons\", which was unknown to me."
+    ]
+   },
+   {
+    "input": "Display the justification report about persons.",
+    "section": "My conclusions:",
+    "expected": 4,
+    "matched": 4,
+    "missing": [],
+    "outOfOrder": [],
+    "extra": [],
+    "expectedLines": [
+     "Every person is masculine or feminine. Because:",
+     "- Every person is a man or a woman.",
+     "- Every woman is feminine.",
+     "- Every man is masculine."
+    ],
+    "producedLines": [
+     "Every person is masculine or feminine. Because:",
+     "- Every person is a man or a woman.",
+     "- Every woman is feminine.",
+     "- Every man is masculine."
+    ]
+   },
+   {
+    "input": "Display the justification report about mothers.",
+    "section": "Notice:",
+    "expected": 1,
+    "matched": 1,
+    "missing": [],
+    "outOfOrder": [],
+    "extra": [],
+    "expectedLines": [
+     "You have entered plural noun \"mothers\", which was unknown to me."
+    ],
+    "producedLines": [
+     "You have entered plural noun \"mothers\", which was unknown to me."
+    ]
+   },
+   {
+    "input": "Display the justification report about mothers.",
+    "section": "My conclusions:",
+    "expected": 24,
+    "matched": 24,
+    "missing": [],
+    "outOfOrder": [],
+    "extra": [],
+    "expectedLines": [
+     "Every mother is not a son. Because:",
+     "- Every mother is feminine.",
+     "- Every son is not feminine.",
+     "Every mother is not a boy. Because:",
+     "- Every mother is feminine.",
+     "- Every boy is not feminine.",
+     "Every mother is feminine. Because:",
+     "- Every mother is a woman.",
+     "- Every woman is feminine.",
+     "Every mother is not a father. Because:",
+     "- Every mother is a woman.",
+     "- Every woman is not a father.",
+     "and:",
+     "- Every mother is feminine.",
+     "- Every father is not feminine.",
+     "Every mother is not masculine. Because:",
+     "- Every mother is a woman.",
+     "- Every woman is not masculine.",
+     "Every mother is not a man. Because:",
+     "- Every mother is feminine.",
+     "- Every man is not feminine.",
+     "and:",
+     "- Every mother is a woman.",
+     "- Every woman is not a man."
+    ],
+    "producedLines": [
+     "Every mother is not a son. Because:",
+     "- Every mother is feminine.",
+     "- Every son is not feminine.",
+     "Every mother is not a boy. Because:",
+     "- Every mother is feminine.",
+     "- Every boy is not feminine.",
+     "Every mother is feminine. Because:",
+     "- Every mother is a woman.",
+     "- Every woman is feminine.",
+     "Every mother is not a father. Because:",
+     "- Every mother is a woman.",
+     "- Every woman is not a father.",
+     "and:",
+     "- Every mother is feminine.",
+     "- Every father is not feminine.",
+     "Every mother is not masculine. Because:",
+     "- Every mother is a woman.",
+     "- Every woman is not masculine.",
+     "Every mother is not a man. Because:",
+     "- Every mother is feminine.",
+     "- Every man is not feminine.",
+     "and:",
+     "- Every mother is a woman.",
+     "- Every woman is not a man."
+    ]
+   },
+   {
+    "input": "Display the justification report about mothers.",
+    "section": "My assumptions:",
+    "expected": 3,
+    "matched": 3,
+    "missing": [],
+    "outOfOrder": [],
+    "extra": [],
+    "expectedLines": [
+     "A mother is probably a person. Because:",
+     "- Every mother is a woman.",
+     "- A woman is probably a person."
+    ],
+    "producedLines": [
+     "A mother is probably a person. Because:",
+     "- Every mother is a woman.",
+     "- A woman is probably a person."
+    ]
+   },
+   {
+    "input": "Display the justification report about women.",
+    "section": "Notice:",
+    "expected": 1,
+    "matched": 1,
+    "missing": [],
+    "outOfOrder": [],
+    "extra": [],
+    "expectedLines": [
+     "You have entered plural noun \"women\", which was unknown to me."
+    ],
+    "producedLines": [
+     "You have entered plural noun \"women\", which was unknown to me."
+    ]
+   },
+   {
+    "input": "Display the justification report about women.",
+    "section": "My conclusions:",
+    "expected": 14,
+    "matched": 14,
+    "missing": [],
+    "outOfOrder": [],
+    "extra": [],
+    "expectedLines": [
+     "Every woman is not a son. Because:",
+     "- Every woman is feminine.",
+     "- Every son is not feminine.",
+     "Every woman is not a boy. Because:",
+     "- Every woman is feminine.",
+     "- Every boy is not feminine.",
+     "Every woman is not a father. Because:",
+     "- Every woman is feminine.",
+     "- Every father is not feminine.",
+     "Every woman is not masculine. Because:",
+     "- Every woman is feminine.",
+     "Every woman is not a man. Because:",
+     "- Every woman is feminine.",
+     "- Every man is not feminine."
+    ],
+    "producedLines": [
+     "Every woman is not a son. Because:",
+     "- Every woman is feminine.",
+     "- Every son is not feminine.",
+     "Every woman is not a boy. Because:",
+     "- Every woman is feminine.",
+     "- Every boy is not feminine.",
+     "Every woman is not a father. Because:",
+     "- Every woman is feminine.",
+     "- Every father is not feminine.",
+     "Every woman is not masculine. Because:",
+     "- Every woman is feminine.",
+     "Every woman is not a man. Because:",
+     "- Every woman is feminine.",
+     "- Every man is not feminine."
+    ]
+   },
+   {
+    "input": "Display the justification report about women.",
+    "section": "My assumptions:",
+    "expected": 5,
+    "matched": 5,
+    "missing": [],
+    "outOfOrder": [],
+    "extra": [],
+    "expectedLines": [
+     "A woman is probably not a girl. Because:",
+     "- Every daughter is a girl or a woman.",
+     "A woman is probably a person. Because:",
+     "- Every person is masculine or feminine.",
+     "- Every woman is feminine."
+    ],
+    "producedLines": [
+     "A woman is probably not a girl. Because:",
+     "- Every daughter is a girl or a woman.",
+     "A woman is probably a person. Because:",
+     "- Every person is masculine or feminine.",
+     "- Every woman is feminine."
+    ]
+   },
+   {
+    "input": "Display the justification report about Paul.",
+    "section": "My conclusions:",
+    "expected": 30,
+    "matched": 30,
+    "missing": [],
+    "outOfOrder": [],
+    "extra": [],
+    "expectedLines": [
+     "Paul is not a daughter. Because:",
+     "- Paul is a son of John.",
+     "- Every son is not a daughter.",
+     "and:",
+     "- Paul is masculine.",
+     "- Every daughter is not masculine.",
+     "Paul is masculine. Because:",
+     "- Paul is a son of John.",
+     "- Every son is masculine.",
+     "Paul is not a girl. Because:",
+     "- Paul is masculine.",
+     "- Every girl is not masculine.",
+     "and:",
+     "- Paul is a son of John.",
+     "- Every son is not a girl.",
+     "Paul is not a mother. Because:",
+     "- Paul is masculine.",
+     "- Every mother is not masculine.",
+     "and:",
+     "- Paul is a son of John.",
+     "- Every son is not a mother.",
+     "Paul is not a woman. Because:",
+     "- Paul is masculine.",
+     "- Every woman is not masculine.",
+     "and:",
+     "- Paul is a son of John.",
+     "- Every son is not a woman.",
+     "Paul is not feminine. Because:",
+     "- Paul is a son of John.",
+     "- Every son is not feminine."
+    ],
+    "producedLines": [
+     "Paul is not a daughter. Because:",
+     "- Paul is a son of John.",
+     "- Every son is not a daughter.",
+     "and:",
+     "- Paul is masculine.",
+     "- Every daughter is not masculine.",
+     "Paul is masculine. Because:",
+     "- Paul is a son of John.",
+     "- Every son is masculine.",
+     "Paul is not a girl. Because:",
+     "- Paul is masculine.",
+     "- Every girl is not masculine.",
+     "and:",
+     "- Paul is a son of John.",
+     "- Every son is not a girl.",
+     "Paul is not a mother. Because:",
+     "- Paul is masculine.",
+     "- Every mother is not masculine.",
+     "and:",
+     "- Paul is a son of John.",
+     "- Every son is not a mother.",
+     "Paul is not a woman. Because:",
+     "- Paul is masculine.",
+     "- Every woman is not masculine.",
+     "and:",
+     "- Paul is a son of John.",
+     "- Every son is not a woman.",
+     "Paul is not feminine. Because:",
+     "- Paul is a son of John.",
+     "- Every son is not feminine."
+    ]
+   },
+   {
+    "input": "Display the justification report about Paul.",
+    "section": "My assumptions:",
+    "expected": 20,
+    "matched": 20,
+    "missing": [],
+    "outOfOrder": [],
+    "extra": [],
+    "expectedLines": [
+     "Paul is probably a person. Because:",
+     "- Paul is a son of John.",
+     "- A son is probably a person.",
+     "Paul is probably a child of John and Anna. Because:",
+     "- Every family has a parent and a child.",
+     "- John is a parent of Paul.",
+     "- Anna is a parent of Paul.",
+     "and:",
+     "- John has probably a child called Paul.",
+     "- Anna has probably a child called Paul.",
+     "and:",
+     "- Every family has a parent and a child.",
+     "- Paul has 2 parents, called John and Anna.",
+     "Paul is probably part of a family. Because:",
+     "- John has probably a child called Paul.",
+     "- Anna has probably a child called Paul.",
+     "- A child is part of every family.",
+     "and:",
+     "- Paul is probably a child of John and Anna.",
+     "- A child is part of every family."
+    ],
+    "producedLines": [
+     "Paul is probably a person. Because:",
+     "- Paul is a son of John.",
+     "- A son is probably a person.",
+     "Paul is probably a child of John and Anna. Because:",
+     "- Every family has a parent and a child.",
+     "- John is a parent of Paul.",
+     "- Anna is a parent of Paul.",
+     "and:",
+     "- John has probably a child called Paul.",
+     "- Anna has probably a child called Paul.",
+     "and:",
+     "- Every family has a parent and a child.",
+     "- Paul has 2 parents, called John and Anna.",
+     "Paul is probably part of a family. Because:",
+     "- John has probably a child called Paul.",
+     "- Anna has probably a child called Paul.",
+     "- A child is part of every family.",
+     "and:",
+     "- Paul is probably a child of John and Anna.",
+     "- A child is part of every family."
+    ]
+   },
+   {
+    "input": "Display the justification report about John.",
+    "section": "My conclusions:",
+    "expected": 15,
+    "matched": 15,
+    "missing": [],
+    "outOfOrder": [],
+    "extra": [],
+    "expectedLines": [
+     "John is part of a family. Because:",
+     "- John is a parent of Paul.",
+     "- A parent is part of every family.",
+     "and:",
+     "- Paul has 2 parents, called John and Anna.",
+     "- A parent is part of every family.",
+     "John, Anna and Michael are parents. Because:",
+     "- John is a parent of Paul.",
+     "- Anna is a parent of Paul.",
+     "- Michael is a parent.",
+     "John and Peter have 7 apples together. Because:",
+     "- John has 3 apples.",
+     "- Peter has 4 apples.",
+     "John has a son called Paul. Because:",
+     "- Paul is a son of John."
+    ],
+    "producedLines": [
+     "John is part of a family. Because:",
+     "- John is a parent of Paul.",
+     "- A parent is part of every family.",
+     "and:",
+     "- Paul has 2 parents, called John and Anna.",
+     "- A parent is part of every family.",
+     "John, Anna and Michael are parents. Because:",
+     "- John is a parent of Paul.",
+     "- Anna is a parent of Paul.",
+     "- Michael is a parent.",
+     "John and Peter have 7 apples together. Because:",
+     "- John has 3 apples.",
+     "- Peter has 4 apples.",
+     "John has a son called Paul. Because:",
+     "- Paul is a son of John."
+    ]
+   },
+   {
+    "input": "Display the justification report about John.",
+    "section": "My assumptions:",
+    "expected": 11,
+    "matched": 11,
+    "missing": [],
+    "outOfOrder": [],
+    "extra": [],
+    "expectedLines": [
+     "John is probably a person. Because:",
+     "- John is a parent of Paul.",
+     "- A parent is probably a person.",
+     "John has probably a child called Paul. Because:",
+     "- Every family has a parent and a child.",
+     "- John is a parent of Paul.",
+     "and:",
+     "- Paul is probably a child of John and Anna.",
+     "and:",
+     "- Every family has a parent and a child.",
+     "- Paul has 2 parents, called John and Anna."
+    ],
+    "producedLines": [
+     "John is probably a person. Because:",
+     "- John is a parent of Paul.",
+     "- A parent is probably a person.",
+     "John has probably a child called Paul. Because:",
+     "- Every family has a parent and a child.",
+     "- John is a parent of Paul.",
+     "and:",
+     "- Paul is probably a child of John and Anna.",
+     "and:",
+     "- Every family has a parent and a child.",
+     "- Paul has 2 parents, called John and Anna."
+    ]
+   },
+   {
+    "input": "Display the justification report about John.",
+    "section": "My questions:",
+    "expected": 9,
+    "matched": 9,
+    "missing": [],
+    "outOfOrder": [],
+    "extra": [],
+    "expectedLines": [
+     "Is John masculine or feminine? Because:",
+     "- John is a parent of Paul.",
+     "- Every parent is masculine or feminine.",
+     "and:",
+     "- John is probably a person.",
+     "- Every person is masculine or feminine.",
+     "Is John a man or a woman? Because:",
+     "- John is probably a person.",
+     "- Every person is a man or a woman."
+    ],
+    "producedLines": [
+     "Is John masculine or feminine? Because:",
+     "- John is a parent of Paul.",
+     "- Every parent is masculine or feminine.",
+     "and:",
+     "- John is probably a person.",
+     "- Every person is masculine or feminine.",
+     "Is John a man or a woman? Because:",
+     "- John is probably a person.",
+     "- Every person is a man or a woman."
+    ]
+   },
+   {
+    "input": "Display the justification report about Anna.",
+    "section": "My conclusions:",
+    "expected": 10,
+    "matched": 10,
+    "missing": [],
+    "outOfOrder": [],
+    "extra": [],
+    "expectedLines": [
+     "Anna is part of a family. Because:",
+     "- Anna is a parent of Paul.",
+     "- A parent is part of every family.",
+     "and:",
+     "- Paul has 2 parents, called John and Anna.",
+     "- A parent is part of every family.",
+     "John, Anna and Michael are parents. Because:",
+     "- Anna is a parent of Paul.",
+     "- John is a parent of Paul.",
+     "- Michael is a parent."
+    ],
+    "producedLines": [
+     "Anna is part of a family. Because:",
+     "- Anna is a parent of Paul.",
+     "- A parent is part of every family.",
+     "and:",
+     "- Paul has 2 parents, called John and Anna.",
+     "- A parent is part of every family.",
+     "John, Anna and Michael are parents. Because:",
+     "- Anna is a parent of Paul.",
+     "- John is a parent of Paul.",
+     "- Michael is a parent."
+    ]
+   },
+   {
+    "input": "Display the justification report about Anna.",
+    "section": "My assumptions:",
+    "expected": 64,
+    "matched": 64,
+    "missing": [],
+    "outOfOrder": [],
+    "extra": [],
+    "expectedLines": [
+     "Anna is maybe not a girl. Because:",
+     "- Anna is possibly a woman.",
+     "- A woman is probably not a girl.",
+     "Anna is possibly not a son. Because:",
+     "- Anna is possibly a mother.",
+     "- Every mother is not a son.",
+     "and:",
+     "- Anna is possibly a woman.",
+     "- Every woman is not a son.",
+     "and:",
+     "- Anna is possibly feminine.",
+     "- Every son is not feminine.",
+     "Anna is probably a person. Because:",
+     "- Anna is a parent of Paul.",
+     "- A parent is probably a person.",
+     "Anna is possibly a mother. Because:",
+     "- Anna is a parent of Paul.",
+     "- Every parent is a father or a mother.",
+     "- Proper noun \"Anna\" is probably feminine.",
+     "Anna is possibly not a father. Because:",
+     "- Anna is possibly a mother.",
+     "- Every mother is not a father.",
+     "and:",
+     "- Anna is possibly a woman.",
+     "- Every woman is not a father.",
+     "and:",
+     "- Anna is possibly feminine.",
+     "- Every father is not feminine.",
+     "Anna is possibly not masculine. Because:",
+     "- Anna is possibly a mother.",
+     "- Every mother is not masculine.",
+     "and:",
+     "- Anna is possibly a woman.",
+     "- Every woman is not masculine.",
+     "Anna is possibly not a man. Because:",
+     "- Anna is possibly a mother.",
+     "- Every mother is not a man.",
+     "and:",
+     "- Anna is possibly a woman.",
+     "- Every woman is not a man.",
+     "and:",
+     "- Anna is possibly feminine.",
+     "- Every man is not feminine.",
+     "Anna is possibly a woman. Because:",
+     "- Anna is possibly a mother.",
+     "- Every mother is a woman.",
+     "and:",
+     "- Anna is a parent of Paul.",
+     "- Every parent is a man or a woman.",
+     "- Proper noun \"Anna\" is probably feminine.",
+     "Anna is possibly feminine. Because:",
+     "- Anna is possibly a mother.",
+     "- Every mother is feminine.",
+     "and:",
+     "- Anna is possibly a woman.",
+     "- Every woman is feminine.",
+     "Anna has probably a child called Paul. Because:",
+     "- Every family has a parent and a child.",
+     "- Anna is a parent of Paul.",
+     "and:",
+     "- Paul is probably a child of John and Anna.",
+     "and:",
+     "- Every family has a parent and a child.",
+     "- Paul has 2 parents, called John and Anna."
+    ],
+    "producedLines": [
+     "Anna is maybe not a girl. Because:",
+     "- Anna is possibly a woman.",
+     "- A woman is probably not a girl.",
+     "Anna is possibly not a son. Because:",
+     "- Anna is possibly a mother.",
+     "- Every mother is not a son.",
+     "and:",
+     "- Anna is possibly a woman.",
+     "- Every woman is not a son.",
+     "and:",
+     "- Anna is possibly feminine.",
+     "- Every son is not feminine.",
+     "Anna is probably a person. Because:",
+     "- Anna is a parent of Paul.",
+     "- A parent is probably a person.",
+     "Anna is possibly a mother. Because:",
+     "- Anna is a parent of Paul.",
+     "- Every parent is a father or a mother.",
+     "- Proper noun \"Anna\" is probably feminine.",
+     "Anna is possibly not a father. Because:",
+     "- Anna is possibly a mother.",
+     "- Every mother is not a father.",
+     "and:",
+     "- Anna is possibly a woman.",
+     "- Every woman is not a father.",
+     "and:",
+     "- Anna is possibly feminine.",
+     "- Every father is not feminine.",
+     "Anna is possibly not masculine. Because:",
+     "- Anna is possibly a mother.",
+     "- Every mother is not masculine.",
+     "and:",
+     "- Anna is possibly a woman.",
+     "- Every woman is not masculine.",
+     "Anna is possibly not a man. Because:",
+     "- Anna is possibly a mother.",
+     "- Every mother is not a man.",
+     "and:",
+     "- Anna is possibly a woman.",
+     "- Every woman is not a man.",
+     "and:",
+     "- Anna is possibly feminine.",
+     "- Every man is not feminine.",
+     "Anna is possibly a woman. Because:",
+     "- Anna is possibly a mother.",
+     "- Every mother is a woman.",
+     "and:",
+     "- Anna is a parent of Paul.",
+     "- Every parent is a man or a woman.",
+     "- Proper noun \"Anna\" is probably feminine.",
+     "Anna is possibly feminine. Because:",
+     "- Anna is possibly a mother.",
+     "- Every mother is feminine.",
+     "and:",
+     "- Anna is possibly a woman.",
+     "- Every woman is feminine.",
+     "Anna has probably a child called Paul. Because:",
+     "- Every family has a parent and a child.",
+     "- Anna is a parent of Paul.",
+     "and:",
+     "- Paul is probably a child of John and Anna.",
+     "and:",
+     "- Every family has a parent and a child.",
+     "- Paul has 2 parents, called John and Anna."
+    ]
+   },
+   {
+    "input": "Display the justification report about Laura.",
+    "section": "My conclusions:",
+    "expected": 32,
+    "matched": 32,
+    "missing": [],
+    "outOfOrder": [],
+    "extra": [],
+    "expectedLines": [
+     "Laura is feminine. Because:",
+     "- Laura is a daughter of Anna.",
+     "- Every daughter is feminine.",
+     "Laura is not a son. Because:",
+     "- Laura is feminine.",
+     "- Every son is not feminine.",
+     "and:",
+     "- Laura is a daughter of Anna.",
+     "- Every daughter is not a son.",
+     "Laura is not a boy. Because:",
+     "- Laura is feminine.",
+     "- Every boy is not feminine.",
+     "and:",
+     "- Laura is a daughter of Anna.",
+     "- Every daughter is not a boy.",
+     "Laura is not a man. Because:",
+     "- Laura is feminine.",
+     "- Every man is not feminine.",
+     "and:",
+     "- Laura is a daughter of Anna.",
+     "- Every daughter is not a man.",
+     "Laura is not a father. Because:",
+     "- Laura is feminine.",
+     "- Every father is not feminine.",
+     "and:",
+     "- Laura is a daughter of Anna.",
+     "- Every daughter is not a father.",
+     "Laura is not masculine. Because:",
+     "- Laura is a daughter of Anna.",
+     "- Every daughter is not masculine.",
+     "Laura is a daughter of Anna. Because:",
+     "- Anna has a daughter called Laura."
+    ],
+    "producedLines": [
+     "Laura is feminine. Because:",
+     "- Laura is a daughter of Anna.",
+     "- Every daughter is feminine.",
+     "Laura is not a son. Because:",
+     "- Laura is feminine.",
+     "- Every son is not feminine.",
+     "and:",
+     "- Laura is a daughter of Anna.",
+     "- Every daughter is not a son.",
+     "Laura is not a boy. Because:",
+     "- Laura is feminine.",
+     "- Every boy is not feminine.",
+     "and:",
+     "- Laura is a daughter of Anna.",
+     "- Every daughter is not a boy.",
+     "Laura is not a man. Because:",
+     "- Laura is feminine.",
+     "- Every man is not feminine.",
+     "and:",
+     "- Laura is a daughter of Anna.",
+     "- Every daughter is not a man.",
+     "Laura is not a father. Because:",
+     "- Laura is feminine.",
+     "- Every father is not feminine.",
+     "and:",
+     "- Laura is a daughter of Anna.",
+     "- Every daughter is not a father.",
+     "Laura is not masculine. Because:",
+     "- Laura is a daughter of Anna.",
+     "- Every daughter is not masculine.",
+     "Laura is a daughter of Anna. Because:",
+     "- Anna has a daughter called Laura."
+    ]
+   },
+   {
+    "input": "Display the justification report about Laura.",
+    "section": "My assumptions:",
+    "expected": 3,
+    "matched": 3,
+    "missing": [],
+    "outOfOrder": [],
+    "extra": [],
+    "expectedLines": [
+     "Laura is probably a person. Because:",
+     "- Laura is a daughter of Anna.",
+     "- A daughter is probably a person."
+    ],
+    "producedLines": [
+     "Laura is probably a person. Because:",
+     "- Laura is a daughter of Anna.",
+     "- A daughter is probably a person."
+    ]
+   },
+   {
+    "input": "Display the justification report about Laura.",
+    "section": "My questions:",
+    "expected": 3,
+    "matched": 3,
+    "missing": [],
+    "outOfOrder": [],
+    "extra": [],
+    "expectedLines": [
+     "Is Laura a girl or a woman? Because:",
+     "- Laura is a daughter of Anna.",
+     "- Every daughter is a girl or a woman."
+    ],
+    "producedLines": [
+     "Is Laura a girl or a woman? Because:",
+     "- Laura is a daughter of Anna.",
+     "- Every daughter is a girl or a woman."
+    ]
+   },
+   {
+    "input": "Display the justification report about Michael.",
+    "section": "My conclusions:",
+    "expected": 7,
+    "matched": 7,
+    "missing": [],
+    "outOfOrder": [],
+    "extra": [],
+    "expectedLines": [
+     "John, Anna and Michael are parents. Because:",
+     "- Michael is a parent.",
+     "- John is a parent of Paul.",
+     "- Anna is a parent of Paul.",
+     "Michael is part of a family. Because:",
+     "- Michael is a parent.",
+     "- A parent is part of every family."
+    ],
+    "producedLines": [
+     "John, Anna and Michael are parents. Because:",
+     "- Michael is a parent.",
+     "- John is a parent of Paul.",
+     "- Anna is a parent of Paul.",
+     "Michael is part of a family. Because:",
+     "- Michael is a parent.",
+     "- A parent is part of every family."
+    ]
+   },
+   {
+    "input": "Display the justification report about Michael.",
+    "section": "My assumptions:",
+    "expected": 6,
+    "matched": 6,
+    "missing": [],
+    "outOfOrder": [],
+    "extra": [],
+    "expectedLines": [
+     "Michael is probably a person. Because:",
+     "- Michael is a parent.",
+     "- A parent is probably a person.",
+     "Michael has probably a child. Because:",
+     "- Every family has a parent and a child.",
+     "- Michael is a parent."
+    ],
+    "producedLines": [
+     "Michael is probably a person. Because:",
+     "- Michael is a parent.",
+     "- A parent is probably a person.",
+     "Michael has probably a child. Because:",
+     "- Every family has a parent and a child.",
+     "- Michael is a parent."
+    ]
+   },
+   {
+    "input": "Display the justification report about Michael.",
+    "section": "My questions:",
+    "expected": 9,
+    "matched": 9,
+    "missing": [],
+    "outOfOrder": [],
+    "extra": [],
+    "expectedLines": [
+     "Is Michael masculine or feminine? Because:",
+     "- Michael is a parent.",
+     "- Every parent is masculine or feminine.",
+     "and:",
+     "- Michael is probably a person.",
+     "- Every person is masculine or feminine.",
+     "Is Michael a man or a woman? Because:",
+     "- Michael is probably a person.",
+     "- Every person is a man or a woman."
+    ],
+    "producedLines": [
+     "Is Michael masculine or feminine? Because:",
+     "- Michael is a parent.",
+     "- Every parent is masculine or feminine.",
+     "and:",
+     "- Michael is probably a person.",
+     "- Every person is masculine or feminine.",
+     "Is Michael a man or a woman? Because:",
+     "- Michael is probably a person.",
+     "- Every person is a man or a woman."
+    ]
+   },
+   {
+    "input": "Display the justification report about Adam.",
+    "section": "My conclusions:",
+    "expected": 3,
+    "matched": 3,
+    "missing": [],
+    "outOfOrder": [],
+    "extra": [],
+    "expectedLines": [
+     "Adam is part of a family. Because:",
+     "- Adam is a child.",
+     "- A child is part of every family."
+    ],
+    "producedLines": [
+     "Adam is part of a family. Because:",
+     "- Adam is a child.",
+     "- A child is part of every family."
+    ]
+   },
+   {
+    "input": "Display the justification report about Adam.",
+    "section": "My assumptions:",
+    "expected": 3,
+    "matched": 3,
+    "missing": [],
+    "outOfOrder": [],
+    "extra": [],
+    "expectedLines": [
+     "Adam has probably a parent. Because:",
+     "- Every family has a parent and a child.",
+     "- Adam is a child."
+    ],
+    "producedLines": [
+     "Adam has probably a parent. Because:",
+     "- Every family has a parent and a child.",
+     "- Adam is a child."
+    ]
+   },
+   {
+    "input": "Display the justification report about Peter.",
+    "section": "My conclusions:",
+    "expected": 3,
+    "matched": 3,
+    "missing": [],
+    "outOfOrder": [],
+    "extra": [],
+    "expectedLines": [
+     "Peter and John have 7 apples together. Because:",
+     "- Peter has 4 apples.",
+     "- John has 3 apples."
+    ],
+    "producedLines": [
+     "Peter and John have 7 apples together. Because:",
+     "- Peter has 4 apples.",
+     "- John has 3 apples."
+    ]
+   },
+   {
+    "input": "Display the justification report about Peter.",
+    "section": "My assumptions:",
+    "expected": 6,
+    "matched": 6,
+    "missing": [],
+    "outOfOrder": [],
+    "extra": [],
+    "expectedLines": [
+     "Peter is probably a child. Because:",
+     "- Every family has a parent and a child.",
+     "- Peter has a parent.",
+     "Peter is probably part of a family. Because:",
+     "- Peter is probably a child.",
+     "- A child is part of every family."
+    ],
+    "producedLines": [
+     "Peter is probably a child. Because:",
+     "- Every family has a parent and a child.",
+     "- Peter has a parent.",
+     "Peter is probably part of a family. Because:",
+     "- Peter is probably a child.",
+     "- A child is part of every family."
+    ]
+   },
+   {
+    "input": "Display the justification report about Ronald.",
+    "section": "My assumptions:",
+    "expected": 9,
+    "matched": 9,
+    "missing": [],
+    "outOfOrder": [],
+    "extra": [],
+    "expectedLines": [
+     "Ronald is possibly a person. Because:",
+     "- Ronald is probably a parent.",
+     "- A parent is probably a person.",
+     "Ronald is probably a parent. Because:",
+     "- Every family has a parent and a child.",
+     "- Ronald has a child.",
+     "Ronald is probably part of a family. Because:",
+     "- Ronald is probably a parent.",
+     "- A parent is part of every family."
+    ],
+    "producedLines": [
+     "Ronald is possibly a person. Because:",
+     "- Ronald is probably a parent.",
+     "- A parent is probably a person.",
+     "Ronald is probably a parent. Because:",
+     "- Every family has a parent and a child.",
+     "- Ronald has a child.",
+     "Ronald is probably part of a family. Because:",
+     "- Ronald is probably a parent.",
+     "- A parent is part of every family."
+    ]
+   },
+   {
+    "input": "Display the justification report about Ronald.",
+    "section": "My questions:",
+    "expected": 9,
+    "matched": 9,
+    "missing": [],
+    "outOfOrder": [],
+    "extra": [],
+    "expectedLines": [
+     "Is Ronald masculine or feminine? Because:",
+     "- Ronald is probably a parent.",
+     "- Every parent is masculine or feminine.",
+     "and:",
+     "- Ronald is possibly a person.",
+     "- Every person is masculine or feminine.",
+     "Is Ronald a man or a woman? Because:",
+     "- Ronald is possibly a person.",
+     "- Every person is a man or a woman."
+    ],
+    "producedLines": [
+     "Is Ronald masculine or feminine? Because:",
+     "- Ronald is probably a parent.",
+     "- Every parent is masculine or feminine.",
+     "and:",
+     "- Ronald is possibly a person.",
+     "- Every person is masculine or feminine.",
+     "Is Ronald a man or a woman? Because:",
+     "- Ronald is possibly a person.",
+     "- Every person is a man or a woman."
+    ]
+   },
+   {
+    "input": "Display the justification report about James.",
+    "section": "My conclusions:",
+    "expected": 42,
+    "matched": 42,
+    "missing": [],
+    "outOfOrder": [],
+    "extra": [],
+    "expectedLines": [
+     "James was not a daughter. Because:",
+     "- James was a man.",
+     "- Every man is not a daughter.",
+     "and:",
+     "- James was the father of Joe.",
+     "- Every father is not a daughter.",
+     "and:",
+     "- James was masculine.",
+     "- Every daughter is not masculine.",
+     "James was not a mother. Because:",
+     "- James was a man.",
+     "- Every man is not a mother.",
+     "and:",
+     "- James was the father of Joe.",
+     "- Every father is not a mother.",
+     "and:",
+     "- James was masculine.",
+     "- Every mother is not masculine.",
+     "James was a man. Because:",
+     "- James was the father of Joe.",
+     "- Every father is a man.",
+     "James was not a woman. Because:",
+     "- James was a man.",
+     "- Every man is not a woman.",
+     "and:",
+     "- James was masculine.",
+     "- Every woman is not masculine.",
+     "and:",
+     "- James was the father of Joe.",
+     "- Every father is not a woman.",
+     "James was masculine. Because:",
+     "- James was a man.",
+     "- Every man is masculine.",
+     "and:",
+     "- James was the father of Joe.",
+     "- Every father is masculine.",
+     "James was not feminine. Because:",
+     "- James was a man.",
+     "- Every man is not feminine.",
+     "and:",
+     "- James was the father of Joe.",
+     "- Every father is not feminine."
+    ],
+    "producedLines": [
+     "James was not a daughter. Because:",
+     "- James was a man.",
+     "- Every man is not a daughter.",
+     "and:",
+     "- James was the father of Joe.",
+     "- Every father is not a daughter.",
+     "and:",
+     "- James was masculine.",
+     "- Every daughter is not masculine.",
+     "James was not a mother. Because:",
+     "- James was a man.",
+     "- Every man is not a mother.",
+     "and:",
+     "- James was the father of Joe.",
+     "- Every father is not a mother.",
+     "and:",
+     "- James was masculine.",
+     "- Every mother is not masculine.",
+     "James was a man. Because:",
+     "- James was the father of Joe.",
+     "- Every father is a man.",
+     "James was not a woman. Because:",
+     "- James was a man.",
+     "- Every man is not a woman.",
+     "and:",
+     "- James was masculine.",
+     "- Every woman is not masculine.",
+     "and:",
+     "- James was the father of Joe.",
+     "- Every father is not a woman.",
+     "James was masculine. Because:",
+     "- James was a man.",
+     "- Every man is masculine.",
+     "and:",
+     "- James was the father of Joe.",
+     "- Every father is masculine.",
+     "James was not feminine. Because:",
+     "- James was a man.",
+     "- Every man is not feminine.",
+     "and:",
+     "- James was the father of Joe.",
+     "- Every father is not feminine."
+    ]
+   },
+   {
+    "input": "Display the justification report about James.",
+    "section": "My assumptions:",
+    "expected": 9,
+    "matched": 9,
+    "missing": [],
+    "outOfOrder": [],
+    "extra": [],
+    "expectedLines": [
+     "James was probably not a boy. Because:",
+     "- James was a man.",
+     "- A man is probably not a boy.",
+     "James was probably a person. Because:",
+     "- James was a man.",
+     "- A man is probably a person.",
+     "and:",
+     "- James was the father of Joe.",
+     "- A father is probably a person."
+    ],
+    "producedLines": [
+     "James was probably not a boy. Because:",
+     "- James was a man.",
+     "- A man is probably not a boy.",
+     "James was probably a person. Because:",
+     "- James was a man.",
+     "- A man is probably a person.",
+     "and:",
+     "- James was the father of Joe.",
+     "- A father is probably a person."
+    ]
+   },
+   {
+    "input": "Display the justification report about Joe.",
+    "section": "My conclusions:",
+    "expected": 4,
+    "matched": 4,
+    "missing": [],
+    "outOfOrder": [],
+    "extra": [],
+    "expectedLines": [
+     "Joe has no father anymore. Because:",
+     "- Joe had a father called James.",
+     "Joe had a father called James. Because:",
+     "- James was the father of Joe."
+    ],
+    "producedLines": [
+     "Joe has no father anymore. Because:",
+     "- Joe had a father called James.",
+     "Joe had a father called James. Because:",
+     "- James was the father of Joe."
+    ]
+   },
+   {
+    "input": "Display the justification report about Socrates.",
+    "section": "My conclusions:",
+    "expected": 3,
+    "matched": 3,
+    "missing": [],
+    "outOfOrder": [],
+    "extra": [],
+    "expectedLines": [
+     "Socrates was mortal. Because:",
+     "- Socrates was a philosopher.",
+     "- Every philosopher is mortal."
+    ],
+    "producedLines": [
+     "Socrates was mortal. Because:",
+     "- Socrates was a philosopher.",
+     "- Every philosopher is mortal."
+    ]
+   },
+   {
+    "input": "Display the justification report about Alex.",
+    "section": "My assumptions:",
+    "expected": 25,
+    "matched": 25,
+    "missing": [],
+    "outOfOrder": [],
+    "extra": [],
+    "expectedLines": [
+     "Alex is probably not a daughter. Because:",
+     "- Alex is probably a man.",
+     "- Every man is not a daughter.",
+     "and:",
+     "- Alex is probably masculine.",
+     "- Every daughter is not masculine.",
+     "Alex is possibly not a boy. Because:",
+     "- Alex is probably a man.",
+     "- A man is probably not a boy.",
+     "Alex is probably not a mother. Because:",
+     "- Alex is probably a man.",
+     "- Every man is not a mother.",
+     "and:",
+     "- Alex is probably masculine.",
+     "- Every mother is not masculine.",
+     "Alex is probably masculine. Because:",
+     "- Alex is probably a man.",
+     "- Every man is masculine.",
+     "Alex is probably not feminine. Because:",
+     "- Alex is probably a man.",
+     "- Every man is not feminine.",
+     "Alex is probably a man. Because:",
+     "- Alex is a person.",
+     "- Every person is a man or a woman.",
+     "- Alex is not a woman."
+    ],
+    "producedLines": [
+     "Alex is probably not a daughter. Because:",
+     "- Alex is probably a man.",
+     "- Every man is not a daughter.",
+     "and:",
+     "- Alex is probably masculine.",
+     "- Every daughter is not masculine.",
+     "Alex is possibly not a boy. Because:",
+     "- Alex is probably a man.",
+     "- A man is probably not a boy.",
+     "Alex is probably not a mother. Because:",
+     "- Alex is probably a man.",
+     "- Every man is not a mother.",
+     "and:",
+     "- Alex is probably masculine.",
+     "- Every mother is not masculine.",
+     "Alex is probably masculine. Because:",
+     "- Alex is probably a man.",
+     "- Every man is masculine.",
+     "Alex is probably not feminine. Because:",
+     "- Alex is probably a man.",
+     "- Every man is not feminine.",
+     "Alex is probably a man. Because:",
+     "- Alex is a person.",
+     "- Every person is a man or a woman.",
+     "- Alex is not a woman."
+    ]
+   },
+   {
+    "input": "Display the justification report about boiling point.",
+    "section": "My conclusions:",
+    "expected": 2,
+    "matched": 2,
+    "missing": [],
+    "outOfOrder": [],
+    "extra": [],
+    "expectedLines": [
+     "A boiling point is characteristic for every kind of liquid. Because:",
+     "- Every kind of liquid has a specific boiling point."
+    ],
+    "producedLines": [
+     "A boiling point is characteristic for every kind of liquid. Because:",
+     "- Every kind of liquid has a specific boiling point."
+    ]
+   },
+   {
+    "input": "Display the justification report about kind of gas.",
+    "section": "My conclusions:",
+    "expected": 2,
+    "matched": 2,
+    "missing": [],
+    "outOfOrder": [],
+    "extra": [],
+    "expectedLines": [
+     "Every kind of gas has a specific condensation point. Because:",
+     "- A condensation point is characteristic for every kind of gas."
+    ],
+    "producedLines": [
+     "Every kind of gas has a specific condensation point. Because:",
+     "- A condensation point is characteristic for every kind of gas."
+    ]
+   },
+   {
+    "input": "Display the justification report about water.",
+    "section": "My assumptions:",
+    "expected": 3,
+    "matched": 3,
+    "missing": [],
+    "outOfOrder": [],
+    "extra": [],
+    "expectedLines": [
+     "Water is probably a kind of liquid. Because:",
+     "- Every kind of liquid has a specific boiling point.",
+     "- Water has a boiling point of 100 degrees centigrade."
+    ],
+    "producedLines": [
+     "Water is probably a kind of liquid. Because:",
+     "- Every kind of liquid has a specific boiling point.",
+     "- Water has a boiling point of 100 degrees centigrade."
+    ]
+   },
+   {
+    "input": "Display the justification report about water vapor.",
+    "section": "My assumptions:",
+    "expected": 3,
+    "matched": 3,
+    "missing": [],
+    "outOfOrder": [],
+    "extra": [],
+    "expectedLines": [
+     "Water vapor is probably a kind of gas. Because:",
+     "- Every kind of gas has a specific condensation point.",
+     "- Water vapor has a condensation point of 100 degrees centigrade."
+    ],
+    "producedLines": [
+     "Water vapor is probably a kind of gas. Because:",
+     "- Every kind of gas has a specific condensation point.",
+     "- Water vapor has a condensation point of 100 degrees centigrade."
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,12 @@
+# Held-out sentences with words that do not appear in the challenge. Not scored; shows the grammar is generic.
+Rex is a dog of Mary.
+Mary has a cat called Tom.
+Every house has an attic.
+An umbrella is part of every kit.
+Every kind of metal has a specific melting point.
+An odor is characteristic for every kind of cheese.
+Every hand has a thumb, a palm and a finger.
+Every team has a coach and a player.
+Zoe is a coach.
+Liam has a coach.
+Olga is the mayor of the Big Apple.

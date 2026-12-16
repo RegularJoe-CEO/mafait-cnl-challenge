@@ -1,0 +1,126 @@
+# Block 9 transcription from page images (challenge.pdf, Dec 16 2026). Justification lines start with "-", "and:" separates alternative justifications.
+# Page 38
+> Display the justification report about parents.
+## My conclusions:
+< Every parent is a man or a woman. Because:
+<   - Every parent is a father or a mother.
+<   - Every mother is a woman.
+<   - Every father is a man.
+< Every parent is masculine or feminine. Because:
+<   - Every parent is a man or a woman.
+<   - Every woman is feminine.
+<   - Every man is masculine.
+<   and:
+<   - Every parent is a father or a mother.
+<   - Every mother is feminine.
+<   - Every father is masculine.
+< A parent and a child are part of every family. Because:
+<   - Every family has a parent and a child.
+## My assumptions:
+< A parent is probably a person. Because:
+<   - Every parent is a man or a woman.
+<   - A man is probably a person.
+<   - A woman is probably a person.
+<   and:
+<   - Every parent is a father or a mother.
+<   - A father is probably a person.
+<   - A mother is probably a person.
+> Display the justification report about persons.
+## Notice:
+< You have entered plural noun "persons", which was unknown to me.
+## My conclusions:
+< Every person is masculine or feminine. Because:
+<   - Every person is a man or a woman.
+<   - Every woman is feminine.
+<   - Every man is masculine.
+# Page 39
+> Display the justification report about mothers.
+## Notice:
+< You have entered plural noun "mothers", which was unknown to me.
+## My conclusions:
+< Every mother is not a son. Because:
+<   - Every mother is feminine.
+<   - Every son is not feminine.
+< Every mother is not a boy. Because:
+<   - Every mother is feminine.
+<   - Every boy is not feminine.
+< Every mother is feminine. Because:
+<   - Every mother is a woman.
+<   - Every woman is feminine.
+< Every mother is not a father. Because:
+<   - Every mother is a woman.
+<   - Every woman is not a father.
+<   and:
+<   - Every mother is feminine.
+<   - Every father is not feminine.
+< Every mother is not masculine. Because:
+<   - Every mother is a woman.
+<   - Every woman is not masculine.
+< Every mother is not a man. Because:
+<   - Every mother is feminine.
+<   - Every man is not feminine.
+<   and:
+<   - Every mother is a woman.
+<   - Every woman is not a man.
+## My assumptions:
+< A mother is probably a person. Because:
+<   - Every mother is a woman.
+<   - A woman is probably a person.
+# Page 40
+> Display the justification report about women.
+## Notice:
+< You have entered plural noun "women", which was unknown to me.
+## My conclusions:
+< Every woman is not a son. Because:
+<   - Every woman is feminine.
+<   - Every son is not feminine.
+< Every woman is not a boy. Because:
+<   - Every woman is feminine.
+<   - Every boy is not feminine.
+< Every woman is not a father. Because:
+<   - Every woman is feminine.
+<   - Every father is not feminine.
+< Every woman is not masculine. Because:
+<   - Every woman is feminine.
+< Every woman is not a man. Because:
+<   - Every woman is feminine.
+<   - Every man is not feminine.
+## My assumptions:
+< A woman is probably not a girl. Because:
+<   - Every daughter is a girl or a woman.
+< A woman is probably a person. Because:
+<   - Every person is masculine or feminine.
+<   - Every woman is feminine.
+# Page 41
+> Display the justification report about Paul.
+## My conclusions:
+< Paul is not a daughter. Because:
+<   - Paul is a son of John.
+<   - Every son is not a daughter.
+<   and:
+<   - Paul is masculine.
+<   - Every daughter is not masculine.
+< Paul is masculine. Because:
+<   - Paul is a son of John.
+<   - Every son is masculine.
+< Paul is not a girl. Because:
+<   - Paul is masculine.
+<   - Every girl is not masculine.
+<   and:
+<   - Paul is a son of John.
+<   - Every son is not a girl.
+< Paul is not a mother. Because:
+<   - Paul is masculine.
+<   - Every mother is not masculine.
+<   and:
+<   - Paul is a son of John.
+<   - Every son is not a mother.
+< Paul is not a woman. Because:
+<   - Paul is masculine.
+<   - Every woman is not masculine.
+<   and:
+<   - Paul is a son of John.
+<   - Every son is not a woman.
+< Paul is not feminine. Because:
+<   - Paul is a son of John.
+<   - Every son is not feminine.

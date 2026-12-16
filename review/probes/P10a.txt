@@ -1,0 +1,5 @@
+Every fish is wet.
+Every cat is not wet.
+Every fish is a swimmer.
+Every swimmer is not a cat.
+Display the justification report about fish.

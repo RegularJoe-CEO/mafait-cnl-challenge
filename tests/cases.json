@@ -1,0 +1,427 @@
+{
+ "source": "challenge.pdf updated December 16, 2026 (md5 5f9f5f96aaa3b9e4b332055a8df3b3f6), text in challenge.txt",
+ "note": "Each case runs in a fresh session. 'given' sentences are entered in order. Each expectation names the given index (0-based) after which the sentence must be produced, its category, and the exact sentence from the document.",
+ "cases": [
+  {
+   "def": "1",
+   "id": "D1-a",
+   "given": [
+    "Paul is a son of John."
+   ],
+   "expect": [
+    {
+     "after": 0,
+     "type": "conclusion",
+     "sentence": "John has a son called Paul."
+    }
+   ]
+  },
+  {
+   "def": "1",
+   "id": "D1-b",
+   "given": [
+    "Anna has a daughter called Laura."
+   ],
+   "expect": [
+    {
+     "after": 0,
+     "type": "conclusion",
+     "sentence": "Laura is a daughter of Anna."
+    }
+   ]
+  },
+  {
+   "def": "2",
+   "id": "D2-a",
+   "given": [
+    "Every car has an engine."
+   ],
+   "expect": [
+    {
+     "after": 0,
+     "type": "conclusion",
+     "sentence": "An engine is part of every car."
+    }
+   ]
+  },
+  {
+   "def": "2",
+   "id": "D2-b",
+   "given": [
+    "A sail is part of every sailboat."
+   ],
+   "expect": [
+    {
+     "after": 0,
+     "type": "conclusion",
+     "sentence": "Every sailboat has a sail."
+    }
+   ]
+  },
+  {
+   "def": "3",
+   "id": "D3-a",
+   "given": [
+    "Every kind of liquid has a specific boiling point."
+   ],
+   "expect": [
+    {
+     "after": 0,
+     "type": "conclusion",
+     "sentence": "A boiling point is characteristic for every kind of liquid."
+    }
+   ]
+  },
+  {
+   "def": "3",
+   "id": "D3-b",
+   "given": [
+    "A condensation point is characteristic for every kind of gas."
+   ],
+   "expect": [
+    {
+     "after": 0,
+     "type": "conclusion",
+     "sentence": "Every kind of gas has a specific condensation point."
+    }
+   ]
+  },
+  {
+   "def": "4",
+   "id": "D4",
+   "given": [
+    "Every family has a parent and a child."
+   ],
+   "expect": [
+    {
+     "after": 0,
+     "type": "conclusion",
+     "sentence": "A parent and a child are part of every family."
+    }
+   ]
+  },
+  {
+   "def": "5a",
+   "id": "D5a-a",
+   "given": [
+    "Every family has a parent and a child.",
+    "Michael is a parent."
+   ],
+   "expect": [
+    {
+     "after": 1,
+     "type": "conclusion",
+     "sentence": "Michael is part of a family."
+    }
+   ]
+  },
+  {
+   "def": "5a",
+   "id": "D5a-b",
+   "given": [
+    "Every family has a parent and a child.",
+    "Adam is a child."
+   ],
+   "expect": [
+    {
+     "after": 1,
+     "type": "conclusion",
+     "sentence": "Adam is part of a family."
+    }
+   ]
+  },
+  {
+   "def": "5b",
+   "id": "D5b-a",
+   "given": [
+    "Every family has a parent and a child.",
+    "Michael is a parent."
+   ],
+   "expect": [
+    {
+     "after": 1,
+     "type": "assumption",
+     "sentence": "Michael has probably a child."
+    }
+   ]
+  },
+  {
+   "def": "5b",
+   "id": "D5b-b",
+   "given": [
+    "Every family has a parent and a child.",
+    "Adam is a child."
+   ],
+   "expect": [
+    {
+     "after": 1,
+     "type": "assumption",
+     "sentence": "Adam has probably a parent."
+    }
+   ]
+  },
+  {
+   "def": "6a",
+   "id": "D6a-a",
+   "given": [
+    "Every family has a parent and a child.",
+    "Peter has a parent."
+   ],
+   "expect": [
+    {
+     "after": 1,
+     "type": "assumption",
+     "sentence": "Peter is probably part of a family."
+    }
+   ]
+  },
+  {
+   "def": "6a",
+   "id": "D6a-b",
+   "given": [
+    "Every family has a parent and a child.",
+    "Ronald has a child."
+   ],
+   "expect": [
+    {
+     "after": 1,
+     "type": "assumption",
+     "sentence": "Ronald is probably part of a family."
+    }
+   ]
+  },
+  {
+   "def": "6b",
+   "id": "D6b-a",
+   "given": [
+    "Every family has a parent and a child.",
+    "Peter has a parent."
+   ],
+   "expect": [
+    {
+     "after": 1,
+     "type": "assumption",
+     "sentence": "Peter is probably a child."
+    }
+   ]
+  },
+  {
+   "def": "6b",
+   "id": "D6b-b",
+   "given": [
+    "Every family has a parent and a child.",
+    "Ronald has a child."
+   ],
+   "expect": [
+    {
+     "after": 1,
+     "type": "assumption",
+     "sentence": "Ronald is probably a parent."
+    }
+   ]
+  },
+  {
+   "def": "7",
+   "id": "D7-a",
+   "given": [
+    "John has 3 apples.",
+    "Peter has 4 apples."
+   ],
+   "expect": [
+    {
+     "after": 1,
+     "type": "conclusion",
+     "sentence": "John and Peter have 7 apples together."
+    }
+   ]
+  },
+  {
+   "def": "7",
+   "id": "D7-neg",
+   "given": [
+    "John has 3 apples.",
+    "Peter has 4 pears."
+   ],
+   "expect": [],
+   "forbid": [
+    {
+     "after": 1,
+     "pattern": "together"
+    }
+   ]
+  },
+  {
+   "def": "8",
+   "id": "D8",
+   "given": [
+    "Every family has a parent and a child.",
+    "Michael is a parent.",
+    "John is a parent of Paul.",
+    "Anna is a parent of Paul."
+   ],
+   "expect": [
+    {
+     "after": 2,
+     "type": "conclusion",
+     "sentence": "John and Michael are parent [plural of 'parent' is unknown]."
+    },
+    {
+     "after": 3,
+     "type": "conclusion",
+     "sentence": "John, Michael and Anna are parent [plural of 'parent' is unknown]."
+    }
+   ]
+  },
+  {
+   "def": "9",
+   "id": "D9",
+   "given": [
+    "Every family has a parent and a child.",
+    "Michael is a parent.",
+    "John is a parent of Paul.",
+    "Anna is a parent of Paul.",
+    "Paul has 2 parents, called John and Anna."
+   ],
+   "expect": [
+    {
+     "after": 2,
+     "type": "conclusion",
+     "sentence": "Paul has a parent called John."
+    },
+    {
+     "after": 3,
+     "type": "conclusion",
+     "sentence": "Paul has 2 parent [plural of 'parent' is unknown], called John and Anna."
+    },
+    {
+     "after": 4,
+     "type": "confirmed",
+     "sentence": "Paul has 2 parent [plural of 'parent' is unknown], called John and Anna."
+    },
+    {
+     "after": 4,
+     "type": "notice",
+     "sentence": "You have entered plural noun \"parents\", which was unknown to me."
+    }
+   ]
+  },
+  {
+   "def": "10",
+   "id": "D10",
+   "given": [
+    "James was the father of Joe."
+   ],
+   "expect": [
+    {
+     "after": 0,
+     "type": "conclusion",
+     "sentence": "Joe has no father anymore."
+    },
+    {
+     "after": 0,
+     "type": "conclusion",
+     "sentence": "Joe had a father called James."
+    }
+   ],
+   "inOrder": true
+  },
+  {
+   "def": "11",
+   "id": "D11",
+   "given": [
+    "James was the father of Joe.",
+    "Every father is a man."
+   ],
+   "expect": [
+    {
+     "after": 1,
+     "type": "conclusion",
+     "sentence": "James was a man."
+    }
+   ]
+  },
+  {
+   "def": "12",
+   "id": "D12",
+   "given": [
+    "Every person is a man or a woman.",
+    "Alex is a man and a woman.",
+    "Alex is a person."
+   ],
+   "expect": [
+    {
+     "after": 1,
+     "type": "conflict",
+     "sentence": "Every person is a man or a woman."
+    },
+    {
+     "after": 2,
+     "type": "question",
+     "sentence": "Is Alex a man or a woman?"
+    }
+   ]
+  },
+  {
+   "def": "13",
+   "id": "D13",
+   "given": [
+    "Every person is a man or a woman.",
+    "Alex is a person.",
+    "Alex is not a woman."
+   ],
+   "expect": [
+    {
+     "after": 2,
+     "type": "answered",
+     "sentence": "Is Alex a man or a woman?"
+    },
+    {
+     "after": 2,
+     "type": "assumption",
+     "sentence": "Alex is probably a man."
+    }
+   ]
+  },
+  {
+   "def": "14",
+   "id": "D14",
+   "given": [
+    "Donald Trump is the president of the United States.",
+    "Joe Biden is the president of the United States.",
+    "Donald Trump is the president of the United States."
+   ],
+   "expect": [
+    {
+     "after": 0,
+     "type": "conclusion",
+     "sentence": "The United States has a president called Donald Trump."
+    },
+    {
+     "after": 1,
+     "type": "conclusion",
+     "sentence": "The United States has a new president called Joe Biden."
+    },
+    {
+     "after": 1,
+     "type": "conclusion",
+     "sentence": "The United States has a previous president called Donald Trump."
+    },
+    {
+     "after": 2,
+     "type": "conclusion",
+     "sentence": "The United States has a new president called Donald Trump."
+    },
+    {
+     "after": 2,
+     "type": "conclusion",
+     "sentence": "The United States has a previous president called Joe Biden."
+    },
+    {
+     "after": 2,
+     "type": "conclusion",
+     "sentence": "The United States had a president called Donald Trump."
+    }
+   ]
+  }
+ ]
+}

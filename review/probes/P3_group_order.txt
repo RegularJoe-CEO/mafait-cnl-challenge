@@ -1,0 +1,3 @@
+Tom is a cat.
+Kim is a cat.
+Lee is a cat.

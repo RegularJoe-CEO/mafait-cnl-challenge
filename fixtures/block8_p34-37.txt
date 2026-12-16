@@ -1,0 +1,138 @@
+# Block 8 transcription from page images p-34..p-37 (challenge.pdf, Dec 16 2026).
+# Format: "> input" then "## section" headers then "< output" lines. Prior state: all earlier block inputs (blocks 1-7) in document order.
+> Every woman is feminine.
+## My conclusions:
+< Every woman is not masculine.
+> Every man is masculine.
+## My assumptions that have been concluded:
+< Every man is not a woman.
+< Every woman is not a man.
+< James was not a woman.
+## My conclusions:
+< Every man is not feminine.
+< Every woman is not a father.
+< Every person is masculine or feminine.
+< Every father is masculine.
+< Every father is not feminine.
+< Every father is not a woman.
+< James was masculine.
+< James was not feminine.
+## My assumptions:
+< A man is probably a person.
+< A woman is probably a person.
+< Alex is probably masculine.
+< Alex is probably not feminine.
+< A father is probably a person.
+< James was probably a person.
+> Every father is a man.
+> Every mother is a woman.
+## My conclusions:
+< Every mother is feminine.
+< Every mother is not a father.
+< Every mother is not masculine.
+< Every mother is not a man.
+< Every man is not a mother.
+< James was not a mother.
+< Every father is not a mother.
+## My assumptions:
+< A mother is probably a person.
+< Alex is probably not a mother.
+> Every parent is a father or a mother.
+## My conclusions:
+< Every parent is a man or a woman.
+< Every parent is masculine or feminine.
+## My assumptions:
+< A parent is probably a person.
+< Anna is probably a person.
+< Anna is possibly a mother.
+< Anna is possibly not a father.
+< Anna is possibly not masculine.
+< Anna is possibly not a man.
+< Anna is possibly a woman.
+< Anna is possibly feminine.
+< John is probably a person.
+< Ronald is possibly a person.
+< Michael is probably a person.
+## My questions:
+< Is John masculine or feminine?
+< Is John a man or a woman?
+< Is Ronald masculine or feminine?
+< Is Ronald a man or a woman?
+< Is Michael masculine or feminine?
+< Is Michael a man or a woman?
+> Every girl is feminine.
+## My conclusions:
+< Every girl is not masculine.
+< Every girl is not a man.
+< Every girl is not a father.
+< Every man is not a girl.
+< Every father is not a girl.
+> Every boy is masculine.
+## My conclusions:
+< Every boy is not feminine.
+< Every boy is not a girl.
+< Every boy is not a mother.
+< Every boy is not a woman.
+< Every girl is not a boy.
+< Every mother is not a boy.
+< Every woman is not a boy.
+> Every son is a boy or a man.
+## My conclusions:
+< Every son is masculine.
+< Every son is not feminine.
+< Every son is not a girl.
+< Every son is not a mother.
+< Every son is not a woman.
+< Every girl is not a son.
+< Every mother is not a son.
+< Every woman is not a son.
+< Paul is masculine.
+< Paul is not a girl.
+< Paul is not a mother.
+< Paul is not a woman.
+< Paul is not feminine.
+## My assumptions:
+< A son is probably a person.
+< Anna is possibly not a son.
+< A boy is probably not a man.
+< A boy is probably a person.
+< A man is probably not a boy.
+< Alex is possibly not a boy.
+< James was probably not a boy.
+< Paul is probably a person.
+> Every daughter is a girl or a woman.
+## My conclusions:
+< Every daughter is feminine.
+< Every daughter is not masculine.
+< Every daughter is not a son.
+< Every daughter is not a boy.
+< Every daughter is not a man.
+< Every daughter is not a father.
+< Every son is not a daughter.
+< Paul is not a daughter.
+< Every boy is not a daughter.
+< Every man is not a daughter.
+< James was not a daughter.
+< Every father is not a daughter.
+< Laura is feminine.
+< Laura is not a son.
+< Laura is not a boy.
+< Laura is not a man.
+< Laura is not a father.
+< Laura is not masculine.
+## My assumptions:
+< A daughter is probably a person.
+< Alex is probably not a daughter.
+< A girl is probably not a woman.
+< A girl is probably a person.
+< A woman is probably not a girl.
+< Anna is maybe not a girl.
+< Laura is probably a person.
+## My questions:
+< Is Laura a girl or a woman?
+> Water has a boiling point of 100 degrees centigrade.
+## My assumptions:
+< Water is probably a kind of liquid.
+> Water vapor has a condensation point of 100 degrees centigrade.
+## My assumptions:
+< Water vapor is probably a kind of gas.

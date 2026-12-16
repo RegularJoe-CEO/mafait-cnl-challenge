@@ -1,0 +1,183 @@
+=== P1_trigger_negadj.txt
+> Kim is brave.
+> Every coward is not brave.
+=== P1b_trigger_negadj_reversed.txt
+> Every coward is not brave.
+> Kim is brave.
+  [conclusion] Kim is not a coward.
+=== P2_question_after.txt
+> Sam is a person.
+> Every person is a man or a woman.
+  [assumption] A man is probably not a woman.
+  [assumption] A woman is probably not a man.
+=== P2b_question_before.txt
+> Every person is a man or a woman.
+  [assumption] A man is probably not a woman.
+  [assumption] A woman is probably not a man.
+> Sam is a person.
+  [question] Is Sam a man or a woman?
+=== P3_group_order.txt
+> Tom is a cat.
+> Kim is a cat.
+  [conclusion] Kim and Tom are cat [plural of 'cat' is unknown].
+> Lee is a cat.
+  [conclusion] Kim, Tom and Lee are cat [plural of 'cat' is unknown].
+=== P3b_group_three_at_once.txt
+> Every vet has a pet and an owner.
+  [conclusion] A pet and an owner are part of every vet.
+> Tom has 3 cats, called Bo, Cy and Di.
+  [conclusion] Bo is a cat of Tom.
+  [conclusion] Cy is a cat of Tom.
+  [conclusion] Di is a cat of Tom.
+  [conclusion] Bo, Cy and Di are cats.
+  [notice] You have entered plural noun "cats", which was unknown to me.
+> Bo is a cat.
+=== P4_chain_late.txt
+> Tom is a cat.
+> Every cat is a feline.
+  [conclusion] Tom is a feline.
+> Every feline is a mammal.
+  [conclusion] Every cat is a mammal.
+  [conclusion] Tom is a mammal.
+> Every mammal is warm.
+  [conclusion] Every feline is warm.
+  [conclusion] Every cat is warm.
+  [conclusion] Tom is warm.
+=== P5_chain_derived_route.txt
+> Tom is a cat.
+> Every feline is warm.
+> Every cat is a feline.
+  [conclusion] Every cat is warm.
+  [conclusion] Tom is a feline.
+  [conclusion] Tom is warm.
+=== P6_name_guess_wrong.txt
+> Every person is a man or a woman.
+  [assumption] A man is probably not a woman.
+  [assumption] A woman is probably not a man.
+> Every man is masculine.
+  [conclusion] Every man is not feminine.
+> Every woman is feminine.
+  [concluded] Every woman is not a man.
+  [concluded] Every man is not a woman.
+  [conclusion] Every woman is not masculine.
+  [conclusion] Every person is masculine or feminine.
+  [assumption] A woman is probably a person.
+  [assumption] A man is probably a person.
+> Every parent is a father or a mother.
+  [assumption] A father is probably not a mother.
+  [assumption] A mother is probably not a father.
+> Every father is a man.
+  [conclusion] Every father is masculine.
+  [conclusion] Every father is not feminine.
+  [conclusion] Every father is not a woman.
+  [conclusion] Every woman is not a father.
+  [assumption] A father is probably a person.
+> Every mother is a woman.
+  [concluded] Every mother is not a father.
+  [concluded] Every father is not a mother.
+  [conclusion] Every mother is feminine.
+  [conclusion] Every mother is not masculine.
+  [conclusion] Every mother is not a man.
+  [conclusion] Every parent is a man or a woman.
+  [conclusion] Every parent is masculine or feminine.
+  [conclusion] Every man is not a mother.
+  [assumption] A mother is probably a person.
+  [assumption] A mother is probably a parent.
+  [assumption] A father is probably a parent.
+  [assumption] A parent is probably a person.
+  [assumption] A woman is probably a parent.
+  [assumption] A man is probably a parent.
+  [assumption] A person is probably a parent.
+> Joshua is a parent of Tim.
+  [conclusion] Tim has a parent called Joshua.
+  [assumption] Joshua is probably a person.
+  [assumption] Joshua is possibly a mother.
+  [assumption] Joshua is possibly not masculine.
+  [assumption] Joshua is possibly not a man.
+  [assumption] Joshua is possibly not a father.
+  [assumption] Joshua is possibly a woman.
+  [assumption] Joshua is possibly feminine.
+=== P7_name_guess_animal.txt
+> Every animal is a male or a female.
+  [assumption] A male is probably not a female.
+  [assumption] A female is probably not a male.
+> Every male is masculine.
+  [conclusion] Every male is not feminine.
+> Every female is feminine.
+  [concluded] Every female is not a male.
+  [concluded] Every male is not a female.
+  [conclusion] Every female is not masculine.
+  [conclusion] Every animal is masculine or feminine.
+  [assumption] A female is probably an animal.
+  [assumption] A male is probably an animal.
+> Every pet is an animal.
+> Luna is a pet.
+  [conclusion] Luna is an animal.
+  [assumption] Luna is possibly not masculine.
+  [assumption] Luna is possibly not a male.
+  [assumption] Luna is possibly a female.
+  [assumption] Luna is possibly feminine.
+=== P8_mix_noun_order.txt
+> Every apple is a fruit.
+> Bo has 2 apples.
+  [notice] You have entered plural noun "apples", which was unknown to me.
+> Cy has 1 apple.
+  [conclusion] Bo and Cy have 3 apples together.
+=== P9_two_partitions_unrelated.txt
+> Every vehicle is a car or a truck.
+  [assumption] A car is probably not a truck.
+  [assumption] A truck is probably not a car.
+> Rex is a vehicle.
+  [question] Is Rex a car or a truck?
+> Rex is not a car.
+  [answered] Is Rex a car or a truck?
+  [conclusion] Rex is a truck.
+=== P9b_answer_second.txt
+> Every vehicle is a car or a truck.
+  [assumption] A car is probably not a truck.
+  [assumption] A truck is probably not a car.
+> Rex is a vehicle.
+  [question] Is Rex a car or a truck?
+> Rex is not a truck.
+  [answered] Is Rex a car or a truck?
+  [assumption] Rex is probably a car.
+=== P10a
+> Every fish is wet.
+> Every cat is not wet.
+  [conclusion] Every fish is not a cat.
+> Every fish is a swimmer.
+> Every swimmer is not a cat.
+> Display the justification report about fish.
+  [conclusion] Every fish is not a cat. Because:
+  [conclusion] - Every fish is a swimmer.
+  [conclusion] - Every swimmer is not a cat.
+  [conclusion] and:
+  [conclusion] - Every fish is wet.
+  [conclusion] - Every cat is not wet.
+=== P10b
+> Every fish is a swimmer.
+> Every swimmer is not a cat.
+  [conclusion] Every fish is not a cat.
+> Every fish is wet.
+> Every cat is not wet.
+> Display the justification report about fish.
+  [conclusion] Every fish is not a cat. Because:
+  [conclusion] - Every fish is wet.
+  [conclusion] - Every cat is not wet.
+  [conclusion] and:
+  [conclusion] - Every fish is a swimmer.
+  [conclusion] - Every swimmer is not a cat.
+=== P10c
+> Every fish is wet.
+> Every cat is not wet.
+  [conclusion] Every fish is not a cat.
+> Every fish is a swimmer.
+> Every swimmer is not a cat.
+> Every swimmer is wet.
+> Display the justification report about fish.
+  [conclusion] Every fish is not a cat. Because:
+  [conclusion] - Every fish is a swimmer.
+  [conclusion] - Every swimmer is not a cat.
+  [conclusion] and:
+  [conclusion] - Every fish is wet.
+  [conclusion] - Every cat is not wet.

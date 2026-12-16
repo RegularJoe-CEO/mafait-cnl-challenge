@@ -1,0 +1,75 @@
+# Page 50 (continuation of report about James)
+< James was not feminine. Because:
+<   - James was a man.
+<   - Every man is not feminine.
+<   and:
+<   - James was the father of Joe.
+<   - Every father is not feminine.
+## My assumptions:
+< James was probably not a boy. Because:
+<   - James was a man.
+<   - A man is probably not a boy.
+< James was probably a person. Because:
+<   - James was a man.
+<   - A man is probably a person.
+<   and:
+<   - James was the father of Joe.
+<   - A father is probably a person.
+> Display the justification report about Joe.
+## My conclusions:
+< Joe has no father anymore. Because:
+<   - Joe had a father called James.
+< Joe had a father called James. Because:
+<   - James was the father of Joe.
+> Display the justification report about Socrates.
+## My conclusions:
+< Socrates was mortal. Because:
+<   - Socrates was a philosopher.
+<   - Every philosopher is mortal.
+# Page 51
+> Display the justification report about Alex.
+## My assumptions:
+< Alex is probably not a daughter. Because:
+<   - Alex is probably a man.
+<   - Every man is not a daughter.
+<   and:
+<   - Alex is probably masculine.
+<   - Every daughter is not masculine.
+< Alex is possibly not a boy. Because:
+<   - Alex is probably a man.
+<   - A man is probably not a boy.
+< Alex is probably not a mother. Because:
+<   - Alex is probably a man.
+<   - Every man is not a mother.
+<   and:
+<   - Alex is probably masculine.
+<   - Every mother is not masculine.
+< Alex is probably masculine. Because:
+<   - Alex is probably a man.
+<   - Every man is masculine.
+< Alex is probably not feminine. Because:
+<   - Alex is probably a man.
+<   - Every man is not feminine.
+< Alex is probably a man. Because:
+<   - Alex is a person.
+<   - Every person is a man or a woman.
+<   - Alex is not a woman.
+# Page 52
+> Display the justification report about boiling point.
+## My conclusions:
+< A boiling point is characteristic for every kind of liquid. Because:
+<   - Every kind of liquid has a specific boiling point.
+> Display the justification report about kind of gas.
+## My conclusions:
+< Every kind of gas has a specific condensation point. Because:
+<   - A condensation point is characteristic for every kind of gas.
+> Display the justification report about water.
+## My assumptions:
+< Water is probably a kind of liquid. Because:
+<   - Every kind of liquid has a specific boiling point.
+<   - Water has a boiling point of 100 degrees centigrade.
+> Display the justification report about water vapor.
+## My assumptions:
+< Water vapor is probably a kind of gas. Because:
+<   - Every kind of gas has a specific condensation point.
+<   - Water vapor has a condensation point of 100 degrees centigrade.
